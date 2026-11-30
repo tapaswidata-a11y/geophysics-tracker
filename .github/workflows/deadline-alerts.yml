@@ -1,15 +1,6 @@
 name: Send Deadline & Announcement Email Alerts
 
 on:
-  schedule:
-    # Runs every Monday at 08:00 UTC
-    - cron: "0 8 * * 1"
-  push:
-    branches:
-      - main
-    paths:
-      - "data/announcements.json"
-      - "data/conferences.json"
   workflow_dispatch:
     inputs:
       days_ahead:

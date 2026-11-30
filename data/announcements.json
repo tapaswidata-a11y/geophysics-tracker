@@ -26,6 +26,24 @@
       "summary": "Applications for EGU General Assembly 2027 on-site and virtual accessibility/inclusivity registration waivers close around January 25, 2027.",
       "link": "https://www.egu27.eu/",
       "emailed": false
+    },
+    {
+      "id": "ann-2026-11-30-goldschmidt",
+      "date": "2026-11-30",
+      "conference_id": "goldschmidt-2027",
+      "title": "Goldschmidt 2027 (Paris) Grant Program Closes ~Feb 11, 2027",
+      "summary": "High-impact travel grants for students and early-career scientists (especially from LMICs) open mid-December and close around February 11, 2027.",
+      "link": "https://www.geochemsoc.org/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-11-30-ias",
+      "date": "2026-11-30",
+      "conference_id": "ias-2027",
+      "title": "IAS 2027 (Sedimentology, Türkiye) Portal Opens Nov 30, 2026",
+      "summary": "Abstract submissions and registration for the 39th International Meeting of Sedimentology open Nov 30, 2026, with IAS Student Travel Grants following.",
+      "link": "https://ias2027izmir.org/",
+      "emailed": false
     }
   ]
 }

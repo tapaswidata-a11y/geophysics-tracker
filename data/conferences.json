@@ -345,6 +345,140 @@
         }
       ],
       "notes": "Exact summer 2027 abstract and grant dates are published on agu.org in spring 2027."
+    },
+    {
+      "id": "ias-2027",
+      "name": "39th International Meeting of Sedimentology (IAS 2027)",
+      "acronym": "IAS 2027",
+      "organizer": "International Association of Sedimentologists",
+      "category": "General Geology & Geochemistry",
+      "subfields": ["Sedimentology", "Stratigraphy", "Basin Analysis", "Paleoclimate"],
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-16",
+      "location": "Çeşme – İzmir, Türkiye",
+      "format": "In-Person",
+      "website": "https://ias2027izmir.org/",
+      "deadlines": {
+        "abstract": "2027-02-15",
+        "travel_grant": "2027-02-28",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "Optional (Needed for Grant)",
+        "membership_note": "IAS student membership is required to apply for IAS Student Travel Grants.",
+        "abstract_fee": "Check portal (opens Nov 30, 2026)"
+      },
+      "grants": [
+        {
+          "title": "IAS Student Travel Grants",
+          "eligibility": "Eligible IAS student members presenting at the meeting.",
+          "coverage": "Travel and participation support."
+        }
+      ],
+      "notes": "Abstract submission and registration open November 30, 2026; travel grant calls follow abstract phases."
+    },
+    {
+      "id": "goldschmidt-2027",
+      "name": "Goldschmidt 2027",
+      "acronym": "Goldschmidt 2027",
+      "organizer": "Geochemical Society & EAG",
+      "category": "General Geology & Geochemistry",
+      "subfields": ["Geochemistry", "Petrology", "Mineralogy", "Earth Evolution", "Geobiology"],
+      "start_date": "2027-07-11",
+      "end_date": "2027-07-16",
+      "location": "Paris, France",
+      "format": "In-Person",
+      "website": "https://www.geochemsoc.org/",
+      "deadlines": {
+        "abstract": "2027-02-11",
+        "travel_grant": "2027-02-11",
+        "waiver": "2027-02-11"
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Anyone can submit an abstract; GS or EAG members receive discounted registration rates.",
+        "abstract_fee": "Check Goldschmidt portal (opens Dec 2026)"
+      },
+      "grants": [
+        {
+          "title": "Goldschmidt Grant Program",
+          "eligibility": "Students and early-career scientists, especially from low-to-lower-middle-income economies and underrepresented groups.",
+          "coverage": "Travel funding assistance, registration support, and mentorship program access."
+        }
+      ],
+      "notes": "Grant applications typically open mid-December and close around February 11, 2027."
+    },
+    {
+      "id": "gsa-connects-2027",
+      "name": "GSA Connects 2027",
+      "acronym": "GSA 2027",
+      "organizer": "Geological Society of America",
+      "category": "General Geology & Geochemistry",
+      "subfields": ["Structural Geology", "Tectonics", "Stratigraphy", "Hydrogeology", "Petrology"],
+      "start_date": "2027-10-16",
+      "end_date": "2027-10-20",
+      "location": "Montréal, Québec, Canada",
+      "format": "In-Person",
+      "website": "https://www.geosociety.org/",
+      "deadlines": {
+        "abstract": "2027-07-20",
+        "travel_grant": "2027-07-20",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Free GSA account required to submit (up to 2 abstracts); GSA members get discounted abstract and registration fees.",
+        "abstract_fee": "Abstract fee applies; separate meeting registration required"
+      },
+      "grants": [
+        {
+          "title": "GSA International Travel Grants",
+          "eligibility": "International researchers/students residing outside North America presenting research.",
+          "coverage": "Travel funding support."
+        },
+        {
+          "title": "On To the Future (OTF) & Division Travel Grants",
+          "eligibility": "Underrepresented students and GSA division/section student presenters.",
+          "coverage": "Travel, registration, and mentoring support."
+        },
+        {
+          "title": "Student Volunteer Registration Waivers",
+          "eligibility": "Students volunteering to monitor sessions.",
+          "coverage": "Meeting registration waiver."
+        }
+      ],
+      "notes": "Technical program runs Oct 17–20; opening reception Oct 16, 2027."
+    },
+    {
+      "id": "igc-2028",
+      "name": "38th International Geological Congress (IGC 2028)",
+      "acronym": "IGC 2028",
+      "organizer": "IUGS",
+      "category": "General Geology & Geochemistry",
+      "subfields": ["All Geosciences", "Tectonics", "Mineral Resources", "Geohazards", "Stratigraphy"],
+      "start_date": "2028-08-12",
+      "end_date": "2028-08-20",
+      "location": "Calgary, Canada",
+      "format": "In-Person",
+      "website": "https://www.igc2028canada.org/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to global geoscientists; check circulars for IUGS/affiliated rates.",
+        "abstract_fee": "TBA (pending 2028 circulars)"
+      },
+      "grants": [
+        {
+          "title": "Hutchison Young Scientists Foundation Travel Grants (IUGS) & Congress Sponsorships",
+          "eligibility": "Young and deserving geoscientists worldwide (especially developing nations).",
+          "coverage": "Substantial travel and congress participation support."
+        }
+      ],
+      "notes": "Held once every 4 years ('Olympics of Earth Sciences'). Theme: 'Geosciences for Humanity'."
     }
   ]
 }

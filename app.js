@@ -148,6 +148,7 @@ function renderConferences() {
       const absBadge = formatDeadlineBadge(c.deadlines?.abstract);
       const grantBadge = formatDeadlineBadge(c.deadlines?.travel_grant);
       const waiverBadge = formatDeadlineBadge(c.deadlines?.waiver);
+      const fees = c.submission_fees || {};
       const grantsHtml = (c.grants || [])
         .slice(0, 3)
         .map((g) => `<span class="grant-chip">🎓 ${escapeHtml(g.title)}</span>`)
@@ -178,6 +179,16 @@ function renderConferences() {
             <div class="deadline-row">
               <span class="deadline-label">Fee Waiver</span>
               <span class="deadline-status ${waiverBadge.cls}">${waiverBadge.text}</span>
+            </div>
+          </div>
+          <div class="fees-box">
+            <div class="deadline-row">
+              <span class="deadline-label">Membership to Submit</span>
+              <span class="fee-val">${escapeHtml(fees.membership_required || 'Check site')}</span>
+            </div>
+            <div class="deadline-row">
+              <span class="deadline-label">Abstract Fee</span>
+              <span class="fee-val">${escapeHtml(fees.abstract_fee || 'Check site')}</span>
             </div>
           </div>
           <div class="grants-preview">${grantsHtml}</div>
@@ -240,10 +251,17 @@ window.openModal = function openModal(confId) {
     )
     .join('');
 
+  const fees = c.submission_fees || {};
   els.modalBody.innerHTML = `
     <div>
       <strong>Subfields:</strong>
       <div class="grants-preview" style="margin-top:0.45rem;">${subfieldsHtml}</div>
+    </div>
+    <div class="grant-detail-item">
+      <h4>Membership &amp; Abstract Submission Fees</h4>
+      <p><strong>Membership Required:</strong> ${escapeHtml(fees.membership_required || 'Check official website')}</p>
+      ${fees.membership_note ? `<p><strong>Details:</strong> ${escapeHtml(fees.membership_note)}</p>` : ''}
+      <p><strong>Abstract Fee:</strong> ${escapeHtml(fees.abstract_fee || 'Check official website')}</p>
     </div>
     <div>
       <strong>Available Grants, Fellowships &amp; Waivers:</strong>

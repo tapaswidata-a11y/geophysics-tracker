@@ -372,7 +372,8 @@ select:focus {
   gap: 0.25rem;
 }
 
-.deadlines-box {
+.deadlines-box,
+.fees-box {
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -380,6 +381,13 @@ select:focus {
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
+}
+
+.fee-val {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: right;
 }
 
 .deadline-row {

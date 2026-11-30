@@ -18,6 +18,11 @@
         "travel_grant": "2026-12-01",
         "waiver": "2027-01-25"
       },
+      "submission_fees": {
+        "membership_required": "Yes",
+        "membership_note": "First authors must be active EGU members for the calendar year (can join/renew during submission).",
+        "abstract_fee": "€50 per abstract (APC, separate from registration)"
+      },
       "grants": [
         {
           "title": "EGU Travel Support (Roland Schlich)",
@@ -54,6 +59,11 @@
         "travel_grant": "2027-02-15",
         "waiver": null
       },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "EEGS membership is not required to submit an abstract, though members receive registration discounts.",
+        "abstract_fee": "~$50 submission fee (historically credited toward main registration)"
+      },
       "grants": [
         {
           "title": "EEGS Foundation Student Travel Scholarships",
@@ -79,6 +89,11 @@
         "abstract": "2027-01-13",
         "travel_grant": "2026-11-30",
         "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Dues-paying SSA membership is not required to submit an abstract (free SSA portal account needed; membership required for travel grants).",
+        "abstract_fee": "$40 (Student) / $80 (Professional), non-refundable"
       },
       "grants": [
         {
@@ -106,6 +121,11 @@
         "travel_grant": null,
         "waiver": null
       },
+      "submission_fees": {
+        "membership_required": "Yes (or Partner ID)",
+        "membership_note": "Requires a JpGU ID with paid fiscal-year dues, OR a partner-society JpGU ID (AGU, EGU, or AOGS members).",
+        "abstract_fee": "No separate per-abstract APC; relies on JpGU ID dues & registration"
+      },
       "grants": [
         {
           "title": "External / Joint-Society Grants (e.g., JpGU-AGU)",
@@ -131,6 +151,11 @@
         "abstract": "2027-01-15",
         "travel_grant": "2027-03-01",
         "waiver": "2027-03-15"
+      },
+      "submission_fees": {
+        "membership_required": "Optional",
+        "membership_note": "EAGE Student Membership is €25/yr (sponsored 1st-year options via Student Fund) and gives major registration discounts.",
+        "abstract_fee": "No separate abstract fee; registration required upon acceptance"
       },
       "grants": [
         {
@@ -163,6 +188,11 @@
         "travel_grant": "2027-02-16",
         "waiver": null
       },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "No blanket individual IUGG membership required; must follow hosting association & assembly registration rules.",
+        "abstract_fee": "Check assembly portal (typically bundled or modest per-abstract fee)"
+      },
       "grants": [
         {
           "title": "IUGG Travel Grants & Association Awards (IASPEI, IAGA, IAHS SYSTA)",
@@ -188,6 +218,11 @@
         "abstract": "2027-01-15",
         "travel_grant": "2027-01-15",
         "waiver": "2027-01-15"
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Standalone membership not required to submit; AOGS, AGU, EGU, and JpGU members get discounted registration.",
+        "abstract_fee": "Included in meeting registration framework (check annual circular)"
       },
       "grants": [
         {
@@ -220,6 +255,11 @@
         "travel_grant": "2027-02-15",
         "waiver": null
       },
+      "submission_fees": {
+        "membership_required": "Yes",
+        "membership_note": "Must be a current SEG, AAPG, or SEPM member (verified after deadline; tiered student dues by World Bank country income).",
+        "abstract_fee": "No separate abstract fee; active membership required"
+      },
       "grants": [
         {
           "title": "SEG / Chevron Student Leadership Symposium (SLS) & Travel Grants",
@@ -251,6 +291,11 @@
         "travel_grant": "2027-05-01",
         "waiver": null
       },
+      "submission_fees": {
+        "membership_required": "Optional",
+        "membership_note": "EAGE student membership is €25/yr and provides discounted conference registration.",
+        "abstract_fee": "No separate abstract fee; registration required upon acceptance"
+      },
       "grants": [
         {
           "title": "EAGE PACE Grants",
@@ -276,6 +321,11 @@
         "abstract": "2027-07-30",
         "travel_grant": "2027-08-15",
         "waiver": "2027-08-15"
+      },
+      "submission_fees": {
+        "membership_required": "Yes",
+        "membership_note": "First authors must be active AGU members or members of a recognized affiliated society.",
+        "abstract_fee": "$45 (Student) / $80 (Regular); waived for World Bank LMIC countries"
       },
       "grants": [
         {

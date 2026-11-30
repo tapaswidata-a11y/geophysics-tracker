@@ -1,5 +1,6 @@
 const state = {
   conferences: [],
+  indianGrants: [],
   announcements: [],
   category: 'All',
   search: '',
@@ -10,6 +11,8 @@ const state = {
 
 const els = {
   grid: document.getElementById('conference-grid'),
+  indianGrid: document.getElementById('indian-grants-grid'),
+  indianCountPill: document.getElementById('indian-count-pill'),
   empty: document.getElementById('empty-state'),
   annList: document.getElementById('announcements-list'),
   lastUpdated: document.getElementById('last-updated-badge'),
@@ -32,6 +35,7 @@ const els = {
   modalBody: document.getElementById('modal-body'),
   modalWebsite: document.getElementById('modal-website-btn'),
   modalIcs: document.getElementById('modal-ics-btn'),
+  modalCopyGrants: document.getElementById('modal-copy-grants-btn'),
   themeToggle: document.getElementById('theme-toggle'),
   themeIcon: document.getElementById('theme-icon')
 };
@@ -89,8 +93,9 @@ function hasAnyOpenDeadline(conf) {
 
 function renderStats() {
   els.statTotal.textContent = state.conferences.length;
-  const totalGrants = state.conferences.reduce((acc, c) => acc + (c.grants?.length || 0), 0);
-  els.statGrants.textContent = totalGrants;
+  const confGrants = state.conferences.reduce((acc, c) => acc + (c.grants?.length || 0), 0);
+  els.statGrants.textContent = confGrants + state.indianGrants.length;
+  els.indianCountPill.textContent = state.indianGrants.length;
 
   let soonCount = 0;
   state.conferences.forEach((c) => {
@@ -206,6 +211,99 @@ function renderConferences() {
     .join('');
 }
 
+function renderIndianGrants() {
+  els.indianGrid.innerHTML = state.indianGrants
+    .map(
+      (g, idx) => `
+      <article class="conf-card">
+        <div class="conf-top">
+          <span class="badge badge-category">${escapeHtml(g.type)}</span>
+          <span class="badge badge-format">${escapeHtml(g.former_name || '')}</span>
+        </div>
+        <div>
+          <h2 class="conf-title">${escapeHtml(g.name)}</h2>
+          <div class="conf-meta">
+            <span>🏛️ ${escapeHtml(g.agency)}</span>
+            <span>⏰ Window: ${escapeHtml(g.window)}</span>
+          </div>
+        </div>
+        <div class="deadlines-box">
+          <div style="font-size:0.83rem;"><strong>Eligibility:</strong> ${escapeHtml(g.eligibility)}</div>
+          <div style="font-size:0.83rem;"><strong>Coverage:</strong> ${escapeHtml(g.coverage)}</div>
+          ${g.notes ? `<div style="font-size:0.8rem;color:var(--text-muted);"><strong>Note:</strong> ${escapeHtml(g.notes)}</div>` : ''}
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-secondary" type="button" onclick="copyIndianGrant(${idx}, this)">
+            📋 Copy Grant
+          </button>
+          <a class="btn btn-primary" href="${escapeHtml(g.portal)}" target="_blank" rel="noopener noreferrer">
+            Portal ↗
+          </a>
+        </div>
+      </article>
+    `
+    )
+    .join('');
+}
+
+window.copyIndianGrant = function copyIndianGrant(idx, btn) {
+  const g = state.indianGrants[idx];
+  if (!g) return;
+  const text = [
+    `${g.name} (${g.former_name || g.agency})`,
+    `Agency: ${g.agency}`,
+    `Application Window: ${g.window}`,
+    `Eligibility: ${g.eligibility}`,
+    `Coverage: ${g.coverage}`,
+    `Portal: ${g.portal}`,
+    g.notes ? `Notes: ${g.notes}` : ''
+  ]
+    .filter(Boolean)
+    .join('\n');
+  copyText(text, btn);
+};
+
+window.copyConfGrant = function copyConfGrant(confId, grantIdx, btn) {
+  const c = state.conferences.find((item) => item.id === confId);
+  const g = c?.grants?.[grantIdx];
+  if (!c || !g) return;
+  const text = [
+    `${g.title} — ${c.name}`,
+    `Dates: ${c.start_date} to ${c.end_date} (${c.location})`,
+    `Grant Deadline: ${c.deadlines?.travel_grant || c.deadlines?.waiver || 'See website'}`,
+    `Eligibility: ${g.eligibility}`,
+    `Coverage: ${g.coverage}`,
+    `Website: ${c.website}`
+  ].join('\n');
+  copyText(text, btn);
+};
+
+function copyText(text, btn) {
+  const finish = () => {
+    if (!btn) return;
+    const orig = btn.textContent;
+    btn.textContent = '✓ Copied!';
+    setTimeout(() => {
+      btn.textContent = orig;
+    }, 1600);
+  };
+  if (navigator.clipboard?.writeText) {
+    navigator.clipboard.writeText(text).then(finish).catch(() => fallbackCopy(text, finish));
+  } else {
+    fallbackCopy(text, finish);
+  }
+}
+
+function fallbackCopy(text, cb) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand('copy');
+  document.body.removeChild(ta);
+  cb();
+}
+
 function renderAnnouncements() {
   const sorted = [...state.announcements].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   els.annList.innerHTML = sorted
@@ -241,9 +339,12 @@ window.openModal = function openModal(confId) {
 
   const grantsHtml = (c.grants || [])
     .map(
-      (g) => `
+      (g, idx) => `
       <div class="grant-detail-item">
-        <h4>${escapeHtml(g.title)}</h4>
+        <div class="grant-detail-header">
+          <h4>${escapeHtml(g.title)}</h4>
+          <button class="btn btn-secondary btn-copy-sm" type="button" onclick="copyConfGrant('${c.id}', ${idx}, this)">📋 Copy</button>
+        </div>
         <p><strong>Eligibility:</strong> ${escapeHtml(g.eligibility)}</p>
         <p><strong>Coverage:</strong> ${escapeHtml(g.coverage)}</p>
       </div>
@@ -363,23 +464,43 @@ function bindEvents() {
     if (e.key === 'Escape') closeModal();
   });
   els.modalIcs.addEventListener('click', () => downloadIcs(state.activeConference));
+  els.modalCopyGrants.addEventListener('click', () => {
+    const c = state.activeConference;
+    if (!c) return;
+    const fees = c.submission_fees || {};
+    const lines = [
+      `${c.name} (${c.start_date} to ${c.end_date}, ${c.location})`,
+      `Website: ${c.website}`,
+      `Membership Required: ${fees.membership_required || 'Check site'}`,
+      `Abstract Fee: ${fees.abstract_fee || 'Check site'}`,
+      `Deadlines: Abstract=${c.deadlines?.abstract || 'TBA'}, Grant=${c.deadlines?.travel_grant || 'TBA'}, Waiver=${c.deadlines?.waiver || 'TBA'}`,
+      '',
+      'Grants & Fellowships:',
+      ...(c.grants || []).map((g) => `- ${g.title}\n  Eligibility: ${g.eligibility}\n  Coverage: ${g.coverage}`)
+    ];
+    copyText(lines.join('\n'), els.modalCopyGrants);
+  });
 }
 
 async function init() {
   initTheme();
   bindEvents();
   try {
-    const [confRes, annRes] = await Promise.all([
+    const [confRes, indRes, annRes] = await Promise.all([
       fetch('data/conferences.json'),
+      fetch('data/indian_grants.json'),
       fetch('data/announcements.json')
     ]);
     const confData = await confRes.json();
+    const indData = await indRes.json();
     const annData = await annRes.json();
     state.conferences = confData.conferences || [];
+    state.indianGrants = indData.indian_grants || [];
     state.announcements = annData.announcements || [];
     els.lastUpdated.textContent = `Updated: ${confData.last_updated || '—'}`;
     renderStats();
     renderConferences();
+    renderIndianGrants();
     renderAnnouncements();
   } catch (err) {
     els.grid.innerHTML = `<p class="empty-state">Failed to load conference data: ${escapeHtml(err.message)}</p>`;

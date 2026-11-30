@@ -58,6 +58,9 @@
       <button class="tab-btn active" data-tab="conferences" role="tab" aria-selected="true">
         Conferences &amp; Grants
       </button>
+      <button class="tab-btn" data-tab="indian-grants" role="tab" aria-selected="false">
+        🇮🇳 Indian &amp; IISER-K Grants <span id="indian-count-pill" class="count-pill">0</span>
+      </button>
       <button class="tab-btn" data-tab="announcements" role="tab" aria-selected="false">
         Announcements <span id="ann-count-pill" class="count-pill">0</span>
       </button>
@@ -102,6 +105,15 @@
       </div>
     </section>
 
+    <!-- Indian & IISER-K Grants Panel -->
+    <section id="tab-indian-grants" class="tab-panel">
+      <div class="info-banner">
+        <strong>For IISER Kolkata Researchers (PhD / Postdoc / ECR):</strong>
+        National government travel grants (ANRF/SERB, CSIR, INSA, MoES) and IISER Kolkata internal/contingency support. Use the <strong>Copy</strong> button on any grant to save details for your application or supervisor email.
+      </div>
+      <div id="indian-grants-grid" class="conference-grid"></div>
+    </section>
+
     <!-- Announcements Panel -->
     <section id="tab-announcements" class="tab-panel">
       <div id="announcements-list" class="announcements-list"></div>
@@ -121,6 +133,7 @@
       </div>
       <div id="modal-body" class="modal-body"></div>
       <div class="modal-footer">
+        <button id="modal-copy-grants-btn" class="btn btn-secondary" type="button">📋 Copy All Grants</button>
         <button id="modal-ics-btn" class="btn btn-secondary" type="button">📅 Download .ics Calendar</button>
         <a id="modal-website-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
           Official Website ↗

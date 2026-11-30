@@ -1,0 +1,77 @@
+{
+  "last_updated": "2026-11-30",
+  "indian_grants": [
+    {
+      "id": "anrf-its",
+      "name": "ANRF International Travel Support (ITS)",
+      "former_name": "Formerly SERB ITS",
+      "agency": "Anusandhan National Research Foundation (DST, Govt. of India)",
+      "type": "National Travel Grant",
+      "eligibility": "Active Indian researchers / PhD scholars at recognized institutions (e.g., IISER Kolkata) with an official acceptance letter to present an original paper. Young researchers (<35 yrs) also eligible for short-term training/schools (up to 21 days).",
+      "coverage": "Economy-class return airfare (shortest route), airport taxes, visa fees, plus registration fee up to ₹50,000 (actual or ₹50,000, whichever is less) for researchers under 35.",
+      "window": "Strictly 60 to 90 days before the event start date",
+      "portal": "https://anrfonline.in/",
+      "notes": "Applications outside the 60–90 day window are systematically rejected. Book tickets through authorized govt travel agents (e.g., Balmer Lawrie / Ashok Travels) as per ANRF rules."
+    },
+    {
+      "id": "csir-hrdg-travel",
+      "name": "CSIR-HRDG Travel Grant Scheme",
+      "former_name": "CSIR Symposia / Conference Travel Grant",
+      "agency": "Council of Scientific & Industrial Research (CSIR-HRDG)",
+      "type": "National Travel Grant",
+      "eligibility": "Young Indian researchers including PhD students, RAs, and non-regular researchers with a PG degree in Science, published paper(s) in refereed journals, and accepted paper as single/lead author. Must not have availed CSIR travel support in the last 3 years.",
+      "coverage": "Up to full reimbursement of actual economy return airfare from nearest airport in India to the venue (shortest route / excursion fare).",
+      "window": "At least 2 months and not more than 4 months before the event",
+      "portal": "https://csirhrdg.res.in/",
+      "notes": "Ideal to pair with an institute/conference registration waiver since CSIR covers airfare."
+    },
+    {
+      "id": "insa-travel",
+      "name": "INSA International Travel Grant",
+      "former_name": "INSA Category I (ISC/ICSU) & Category II",
+      "agency": "Indian National Science Academy (INSA)",
+      "type": "National Academy Grant",
+      "eligibility": "Category I: International conferences sponsored by ISC/ICSU and affiliated unions (e.g., IUGG, IGC). Category II: Non-ICSU conferences (often prioritizes established scientists >35 yrs or specific young scientist awardees).",
+      "coverage": "Partial international airfare, maintenance allowance for conference duration, and registration fees where applicable.",
+      "window": "Check INSA annual/quarterly deadlines (typically 2–3 months ahead)",
+      "portal": "https://insaindia.res.in/",
+      "notes": "Especially relevant for IUGG 2027 and IGC 2028 since they are ISC-affiliated union congresses."
+    },
+    {
+      "id": "moes-support",
+      "name": "MoES / ESSO Earth Sciences Travel & Project Support",
+      "former_name": "Ministry of Earth Sciences Funding",
+      "agency": "Ministry of Earth Sciences (Govt. of India)",
+      "type": "Ministry / Project Grant",
+      "eligibility": "PhD scholars and researchers working on MoES/ESSO-funded projects or attending MoES co-sponsored Earth, Ocean, Atmospheric, or Seismology conferences.",
+      "coverage": "Travel, registration, and per diem as provisioned in the sanctioned MoES project budget or workshop call.",
+      "window": "As per project / MoES circular",
+      "portal": "https://www.moes.gov.in/",
+      "notes": "Check with your IISER Kolkata PI if your research group holds an active MoES/NCPOR/NCS grant."
+    },
+    {
+      "id": "iiserk-internal",
+      "name": "IISER Kolkata Internal PhD Travel Support",
+      "former_name": "Institute / DoAA / Department Travel Assistance",
+      "agency": "IISER Kolkata (DoAA / Academic Section / DES)",
+      "type": "Institute Support",
+      "eligibility": "Regular PhD scholars at IISER Kolkata with an accepted oral/poster presentation at an international conference (typically availed once during PhD tenure, subject to PGAC & DoAA approval).",
+      "coverage": "Partial financial assistance toward registration fees, travel, or accommodation (subject to current institute ceiling).",
+      "window": "Apply well in advance via Department PGAC & DoAA office after abstract acceptance",
+      "portal": "https://www.iiserkol.ac.in/",
+      "notes": "Can often be combined with ANRF/CSIR airfare support (without claiming duplicate expenses) to cover registration + local stay."
+    },
+    {
+      "id": "fellowship-contingency",
+      "name": "PhD Fellowship Contingency (CSIR / UGC / INSPIRE / Institute)",
+      "former_name": "Annual Research Contingency Grant",
+      "agency": "CSIR / UGC / DST-INSPIRE / MoE",
+      "type": "Fellowship Contingency",
+      "eligibility": "Active CSIR-NET, UGC-NET, DST-INSPIRE, or Institute PhD fellows at IISER Kolkata.",
+      "coverage": "Can typically be utilized for society membership dues, abstract submission fees, conference registration, and domestic travel (subject to agency & IISER-K Finance rules).",
+      "window": "Rolling (within annual financial year)",
+      "portal": "https://www.iiserkol.ac.in/",
+      "notes": "Verify current permissible heads with IISER Kolkata Finance/Accounts before paying international registration."
+    }
+  ]
+}

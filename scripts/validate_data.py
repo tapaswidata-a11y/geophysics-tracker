@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFERENCES_FILE = ROOT / "data" / "conferences.json"
 ANNOUNCEMENTS_FILE = ROOT / "data" / "announcements.json"
+INDIAN_GRANTS_FILE = ROOT / "data" / "indian_grants.json"
 
 
 def check_iso_date(value: str, label: str) -> None:
@@ -47,8 +48,17 @@ def validate() -> None:
                 raise ValueError(f"Announcement at index {idx} is missing '{req}'")
         check_iso_date(ann["date"], f"{ann['id']}.date")
 
+    ind_data = json.loads(INDIAN_GRANTS_FILE.read_text(encoding="utf-8"))
+    if "indian_grants" not in ind_data or not isinstance(ind_data["indian_grants"], list):
+        raise ValueError("indian_grants.json must contain an 'indian_grants' list")
+    for idx, grant in enumerate(ind_data["indian_grants"]):
+        for req in ("id", "name", "agency", "eligibility", "coverage", "portal"):
+            if not grant.get(req):
+                raise ValueError(f"Indian grant at index {idx} is missing '{req}'")
+
     print(
         f"Validation passed: {len(conf_data['conferences'])} conferences, "
+        f"{len(ind_data['indian_grants'])} Indian grants, "
         f"{len(ann_data['announcements'])} announcements."
     )
 

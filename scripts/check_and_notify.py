@@ -106,12 +106,13 @@ def build_email_bodies(upcoming: list[dict], new_announcements: list[dict], site
 
 
 def send_email(subject: str, plain_body: str, html_body: str) -> None:
-    host = os.environ["SMTP_HOST"]
-    port = int(os.environ.get("SMTP_PORT", "465"))
+    host = os.environ.get("SMTP_HOST") or "smtp.gmail.com"
+    port = int(os.environ.get("SMTP_PORT") or "587")
     user = os.environ["SMTP_USER"]
-    password = os.environ["SMTP_PASS"]
-    mail_from = os.environ.get("MAIL_FROM", user)
-    recipients = [addr.strip() for addr in os.environ["MAIL_TO"].split(",") if addr.strip()]
+    password = os.environ.get("SMTP_PASSWORD") or os.environ["SMTP_PASS"]
+    mail_from = os.environ.get("MAIL_FROM") or user
+    raw_to = os.environ.get("RECIPIENT_EMAIL") or os.environ["MAIL_TO"]
+    recipients = [addr.strip() for addr in raw_to.split(",") if addr.strip()]
 
     msg = EmailMessage()
     msg["Subject"] = subject

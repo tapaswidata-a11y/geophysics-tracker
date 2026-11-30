@@ -1,0 +1,31 @@
+{
+  "announcements": [
+    {
+      "id": "ann-2026-11-30-iugg",
+      "date": "2026-11-30",
+      "conference_id": "iugg-2027",
+      "title": "IUGG 2027 Abstract & Travel Grant Portal Open",
+      "summary": "Abstract submissions and travel grant applications for the 29th IUGG General Assembly in Incheon, South Korea are open until February 16, 2027.",
+      "link": "https://iugg2027korea.org/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-11-30-aogs",
+      "date": "2026-11-30",
+      "conference_id": "aogs-2027",
+      "title": "AOGS 2027 Funding Requests Close January 15, 2027",
+      "summary": "Submit your abstract and funding request via the MARS portal before January 15, 2027. Reduced fees are available for World Bank LMIC economies.",
+      "link": "https://www.asiaoceania.org/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-11-30-egu",
+      "date": "2026-11-30",
+      "conference_id": "egu-2027",
+      "title": "EGU27 Accessibility & Inclusivity Waivers Close Jan 25, 2027",
+      "summary": "Applications for EGU General Assembly 2027 on-site and virtual accessibility/inclusivity registration waivers close around January 25, 2027.",
+      "link": "https://www.egu27.eu/",
+      "emailed": false
+    }
+  ]
+}

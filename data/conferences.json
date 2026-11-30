@@ -1,0 +1,300 @@
+{
+  "last_updated": "2026-11-30",
+  "conferences": [
+    {
+      "id": "egu-2027",
+      "name": "EGU General Assembly 2027 (EGU27)",
+      "acronym": "EGU27",
+      "organizer": "European Geosciences Union",
+      "category": "General Geophysics",
+      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Hydrology", "Atmospheric", "Planetary"],
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-09",
+      "location": "Vienna, Austria",
+      "format": "Hybrid",
+      "website": "https://www.egu27.eu/",
+      "deadlines": {
+        "abstract": "2027-01-13",
+        "travel_grant": "2026-12-01",
+        "waiver": "2027-01-25"
+      },
+      "grants": [
+        {
+          "title": "EGU Travel Support (Roland Schlich)",
+          "eligibility": "Early-career scientists (ECS) and researchers from low- and middle-income countries (LMICs) who are first authors.",
+          "coverage": "Registration fee waiver, abstract processing charge refund, and up to €400 travel contribution."
+        },
+        {
+          "title": "Accessibility & Inclusivity Waivers",
+          "eligibility": "On-site and virtual participants facing barriers (disability, chronic illness, caring responsibilities, gender/religious needs).",
+          "coverage": "Full registration fee waiver."
+        },
+        {
+          "title": "EDI Participation Support Fund",
+          "eligibility": "Researchers with extenuating circumstances, career gaps, or unemployment.",
+          "coverage": "Financial backing and fee waivers."
+        }
+      ],
+      "notes": "Abstract-linked travel support usually closes in early December prior to the general January abstract deadline."
+    },
+    {
+      "id": "sageep-2027",
+      "name": "SAGEEP 2027 (39th Symposium on the Application of Geophysics to Engineering and Environmental Problems)",
+      "acronym": "SAGEEP 2027",
+      "organizer": "EEGS",
+      "category": "Near-Surface & Applied",
+      "subfields": ["Near-Surface", "Engineering", "Environmental", "Munitions Response"],
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-15",
+      "location": "Nashville, TN, USA",
+      "format": "In-Person",
+      "website": "https://www.eegs.org/",
+      "deadlines": {
+        "abstract": "2027-01-15",
+        "travel_grant": "2027-02-15",
+        "waiver": null
+      },
+      "grants": [
+        {
+          "title": "EEGS Foundation Student Travel Scholarships",
+          "eligibility": "Undergraduate and graduate students presenting near-surface geophysics research.",
+          "coverage": "Travel and registration support."
+        }
+      ],
+      "notes": "Held jointly with the 4th Munitions Response Meeting (MRM). Theme: Humanitarian Geophysics."
+    },
+    {
+      "id": "ssa-2027",
+      "name": "SSA Annual Meeting 2027",
+      "acronym": "SSA 2027",
+      "organizer": "Seismological Society of America",
+      "category": "Seismology",
+      "subfields": ["Seismology", "Earthquake Hazards", "Tectonics"],
+      "start_date": "2027-04-20",
+      "end_date": "2027-04-24",
+      "location": "Seattle, WA, USA",
+      "format": "In-Person",
+      "website": "https://www.seismosoc.org/",
+      "deadlines": {
+        "abstract": "2027-01-13",
+        "travel_grant": "2026-11-30",
+        "waiver": null
+      },
+      "grants": [
+        {
+          "title": "SSA Travel Grants (Student, Early-Career, International, ESC/SSA)",
+          "eligibility": "First author on an accepted abstract; advisor letter required for students/early-career.",
+          "coverage": "Complimentary registration + up to $2,000 (North America) or $3,000 (International) for travel/lodging."
+        }
+      ],
+      "notes": "For inquiries regarding 2027 travel grants, contact ssagrants@seismosoc.org."
+    },
+    {
+      "id": "jpgu-2027",
+      "name": "JpGU Meeting 2027",
+      "acronym": "JpGU 2027",
+      "organizer": "Japan Geoscience Union",
+      "category": "General Geophysics",
+      "subfields": ["Solid Earth", "Space & Planetary", "Atmospheric", "Biogeosciences"],
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-28",
+      "location": "Chiba, Japan",
+      "format": "Hybrid",
+      "website": "https://www.jpgu.org/meeting_e2027/",
+      "deadlines": {
+        "abstract": "2027-02-18",
+        "travel_grant": null,
+        "waiver": null
+      },
+      "grants": [
+        {
+          "title": "External / Joint-Society Grants (e.g., JpGU-AGU)",
+          "eligibility": "JpGU generally does not fund standard travel expenses directly; check Financial Support & Subsidies page for annual partner grants.",
+          "coverage": "Varies by partner society."
+        }
+      ],
+      "notes": "Detailed scientific program typically publishes at the end of March."
+    },
+    {
+      "id": "eage-annual-2027",
+      "name": "88th EAGE Annual Conference & Exhibition 2027",
+      "acronym": "EAGE Annual 2027",
+      "organizer": "European Association of Geoscientists and Engineers",
+      "category": "Exploration & Applied",
+      "subfields": ["Exploration", "Seismic Imaging", "Energy Transition", "Subsurface"],
+      "start_date": "2027-05-31",
+      "end_date": "2027-06-03",
+      "location": "Amsterdam, Netherlands",
+      "format": "In-Person",
+      "website": "https://eageannual.org/",
+      "deadlines": {
+        "abstract": "2027-01-15",
+        "travel_grant": "2027-03-01",
+        "waiver": "2027-03-15"
+      },
+      "grants": [
+        {
+          "title": "EAGE Student Fund & PACE Grants",
+          "eligibility": "Students and active geoscientists (PACE) lacking full institutional funding.",
+          "coverage": "Travel/participation grants and subsidized €25 student membership."
+        },
+        {
+          "title": "Economic Hardship Programme & Fee Waivers",
+          "eligibility": "Individuals facing strict financial limitations; delegate waivers evaluated first-come, first-served.",
+          "coverage": "Full delegate conference & exhibition registration waiver."
+        }
+      ],
+      "notes": "Includes student competitions such as the Laurie Dake Challenge."
+    },
+    {
+      "id": "iugg-2027",
+      "name": "29th IUGG General Assembly 2027",
+      "acronym": "IUGG 2027",
+      "organizer": "International Union of Geodesy and Geophysics",
+      "category": "General Geophysics",
+      "subfields": ["Geodesy", "Seismology", "Geomagnetism", "Volcanology", "Hydrology", "Cryosphere"],
+      "start_date": "2027-07-16",
+      "end_date": "2027-07-22",
+      "location": "Incheon, Republic of Korea",
+      "format": "In-Person",
+      "website": "https://iugg2027korea.org/",
+      "deadlines": {
+        "abstract": "2027-02-16",
+        "travel_grant": "2027-02-16",
+        "waiver": null
+      },
+      "grants": [
+        {
+          "title": "IUGG Travel Grants & Association Awards (IASPEI, IAGA, IAHS SYSTA)",
+          "eligibility": "Early-career researchers and scientists from low- and middle-income countries (LMICs).",
+          "coverage": "Partial/full travel and registration support. Notifications scheduled for March 17, 2027."
+        }
+      ],
+      "notes": "Theme: 'One Future, One Earth: All Geosciences for All'. Grants run concurrently with abstract submission."
+    },
+    {
+      "id": "aogs-2027",
+      "name": "24th AOGS Annual Meeting 2027",
+      "acronym": "AOGS 2027",
+      "organizer": "Asia Oceania Geosciences Society",
+      "category": "General Geophysics",
+      "subfields": ["Solid Earth", "Hydrology", "Ocean Sciences", "Atmospheric", "Planetary", "Solar-Terrestrial"],
+      "start_date": "2027-07-25",
+      "end_date": "2027-07-30",
+      "location": "Singapore",
+      "format": "In-Person",
+      "website": "https://www.asiaoceania.org/",
+      "deadlines": {
+        "abstract": "2027-01-15",
+        "travel_grant": "2027-01-15",
+        "waiver": "2027-01-15"
+      },
+      "grants": [
+        {
+          "title": "AOGS Funding Requests & Comps Scheme",
+          "eligibility": "PhD students and early-career presenters; funding requests submitted via MARS portal.",
+          "coverage": "Travel support and convener-allocated complimentary registrations (AOGS Comps)."
+        },
+        {
+          "title": "World Bank LMIC Reduced Registration",
+          "eligibility": "Presenters residing in World Bank-defined low- and lower-middle-income economies.",
+          "coverage": "Reduced conference registration fees."
+        }
+      ],
+      "notes": "Abstract and funding request portal opened October 26, 2026 and closes strictly January 15, 2027."
+    },
+    {
+      "id": "seg-image-2027",
+      "name": "SEG / AAPG IMAGE 2027",
+      "acronym": "IMAGE 2027",
+      "organizer": "SEG & AAPG",
+      "category": "Exploration & Applied",
+      "subfields": ["Exploration Geophysics", "Seismic", "Reservoir", "Energy"],
+      "start_date": "2027-08-30",
+      "end_date": "2027-09-02",
+      "location": "Houston, TX, USA",
+      "format": "In-Person",
+      "website": "https://www.imageevent.org/",
+      "deadlines": {
+        "abstract": "2027-03-15",
+        "travel_grant": "2027-02-15",
+        "waiver": null
+      },
+      "grants": [
+        {
+          "title": "SEG / Chevron Student Leadership Symposium (SLS) & Travel Grants",
+          "eligibility": "Active SEG student chapter officers.",
+          "coverage": "Airfare, lodging, per diem, and IMAGE registration."
+        },
+        {
+          "title": "SEG General Scholarships & Student Travel",
+          "eligibility": "Undergraduate and graduate geophysics students.",
+          "coverage": "US$500 to US$10,000 scholarships and meeting travel support (typical deadline March 1)."
+        }
+      ],
+      "notes": "Verify exact 2027 SLS and scholarship deadlines on seg.org."
+    },
+    {
+      "id": "eage-nsg-2027",
+      "name": "EAGE Near Surface Geoscience / EMI 2027",
+      "acronym": "EAGE NSG 2027",
+      "organizer": "EAGE",
+      "category": "Near-Surface & Applied",
+      "subfields": ["Near-Surface", "Mineral Exploration", "Infrastructure", "UXO", "Hydrogeophysics"],
+      "start_date": "2027-09-12",
+      "end_date": "2027-09-16",
+      "location": "Prague, Czech Republic",
+      "format": "In-Person",
+      "website": "https://eagensg.org/",
+      "deadlines": {
+        "abstract": "2027-04-15",
+        "travel_grant": "2027-05-01",
+        "waiver": null
+      },
+      "grants": [
+        {
+          "title": "EAGE PACE Grants",
+          "eligibility": "Accepted speakers and active geoscientists unable to secure full institutional funding.",
+          "coverage": "Registration and/or travel assistance."
+        }
+      ],
+      "notes": "Includes parallel conferences on Environmental & Engineering Geophysics, Mineral Exploration, and Infrastructure."
+    },
+    {
+      "id": "agu-2027",
+      "name": "AGU Fall Meeting 2027 (AGU27)",
+      "acronym": "AGU27",
+      "organizer": "American Geophysical Union",
+      "category": "General Geophysics",
+      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Tectonophysics", "Planetary", "Climate"],
+      "start_date": "2027-12-13",
+      "end_date": "2027-12-17",
+      "location": "Washington, D.C., USA",
+      "format": "Hybrid",
+      "website": "https://www.agu.org/",
+      "deadlines": {
+        "abstract": "2027-07-30",
+        "travel_grant": "2027-08-15",
+        "waiver": "2027-08-15"
+      },
+      "grants": [
+        {
+          "title": "AGU Student Travel Grants",
+          "eligibility": "Enrolled student AGU members who are first author/presenter on a submitted abstract.",
+          "coverage": "Offset costs for in-person or virtual attendance."
+        },
+        {
+          "title": "Lloyd V. Berkner Travel Fellowship",
+          "eligibility": "Earth and space scientists from developing countries.",
+          "coverage": "Travel and meeting support."
+        },
+        {
+          "title": "Hardship, Dependent Care & Section Waivers",
+          "eligibility": "Members facing financial hardship, unemployment, or dependent-care needs.",
+          "coverage": "Registration waivers and dependent-care grants."
+        }
+      ],
+      "notes": "Exact summer 2027 abstract and grant dates are published on agu.org in spring 2027."
+    }
+  ]
+}

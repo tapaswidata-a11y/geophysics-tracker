@@ -1,0 +1,57 @@
+name: Send Deadline & Announcement Email Alerts
+
+on:
+  schedule:
+    # Runs every Monday at 08:00 UTC
+    - cron: "0 8 * * 1"
+  push:
+    branches:
+      - main
+    paths:
+      - "data/announcements.json"
+      - "data/conferences.json"
+  workflow_dispatch:
+    inputs:
+      days_ahead:
+        description: "Days ahead to check for upcoming deadlines"
+        required: false
+        default: "45"
+
+permissions:
+  contents: write
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON data
+        run: python scripts/validate_data.py
+
+      - name: Check deadlines & send email digest
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          DAYS="${{ github.event.inputs.days_ahead || '45' }}"
+          python scripts/check_and_notify.py --days-ahead "$DAYS" --mark-emailed
+
+      - name: Commit emailed announcement flags
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/announcements.json; then
+            git add data/announcements.json
+            git commit -m "chore: mark sent announcements as emailed [skip ci]"
+            git push
+          fi

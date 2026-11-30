@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoPulse — Geophysics Conferences, Grants &amp; Waivers Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12h3l2.5-7 4 14 3.5-10 2 3H22" />
+          </svg>
+        </div>
+        <div>
+          <h1>GeoPulse Tracker</h1>
+          <p class="subtitle">Geophysics Conferences, Travel Grants &amp; Fee Waivers</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="last-updated-badge" class="meta-pill">Updated: —</span>
+        <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Toggle color theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Stats Overview -->
+    <section class="stats-grid" aria-label="Tracker Summary">
+      <div class="stat-card">
+        <span class="stat-label">Tracked Conferences</span>
+        <strong id="stat-total" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Active Grant / Waiver Programs</span>
+        <strong id="stat-grants" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-card-urgent">
+        <span class="stat-label">Deadlines in Next 45 Days</span>
+        <strong id="stat-soon" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Recent Announcements</span>
+        <strong id="stat-announcements" class="stat-value">0</strong>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <div class="tabs-bar" role="tablist">
+      <button class="tab-btn active" data-tab="conferences" role="tab" aria-selected="true">
+        Conferences &amp; Grants
+      </button>
+      <button class="tab-btn" data-tab="announcements" role="tab" aria-selected="false">
+        Announcements <span id="ann-count-pill" class="count-pill">0</span>
+      </button>
+    </div>
+
+    <!-- Conferences Panel -->
+    <section id="tab-conferences" class="tab-panel active">
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search conferences, locations, subfields, or grant names..."
+            aria-label="Search conferences"
+          />
+        </div>
+        <div class="select-wrap">
+          <select id="sort-select" aria-label="Sort conferences">
+            <option value="deadline">Sort by: Next Deadline</option>
+            <option value="date">Sort by: Conference Date</option>
+            <option value="name">Sort by: Name (A–Z)</option>
+          </select>
+        </div>
+        <label class="checkbox-pill">
+          <input id="filter-open-only" type="checkbox" />
+          <span>Open deadlines only</span>
+        </label>
+      </div>
+
+      <div id="category-filters" class="filter-pills" role="group" aria-label="Filter by category">
+        <button class="pill active" data-category="All">All</button>
+        <button class="pill" data-category="General Geophysics">General Geophysics</button>
+        <button class="pill" data-category="Seismology">Seismology</button>
+        <button class="pill" data-category="Exploration & Applied">Exploration &amp; Applied</button>
+        <button class="pill" data-category="Near-Surface & Applied">Near-Surface &amp; Applied</button>
+      </div>
+
+      <div id="conference-grid" class="conference-grid"></div>
+      <div id="empty-state" class="empty-state hidden">
+        <p>No conferences match your current filters.</p>
+      </div>
+    </section>
+
+    <!-- Announcements Panel -->
+    <section id="tab-announcements" class="tab-panel">
+      <div id="announcements-list" class="announcements-list"></div>
+    </section>
+  </main>
+
+  <!-- Conference Detail Modal -->
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="badge badge-category"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-meta" class="modal-meta"></p>
+        </div>
+        <button id="modal-close" class="btn btn-ghost" type="button" aria-label="Close details">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <button id="modal-ics-btn" class="btn btn-secondary" type="button">📅 Download .ics Calendar</button>
+        <a id="modal-website-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          Official Website ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Maintained via GitHub • Automated weekly deadline digests &amp; announcement alerts via GitHub Actions.</p>
+      <p>Data source: <code>data/conferences.json</code> &amp; <code>data/announcements.json</code></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

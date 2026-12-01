@@ -7,7 +7,16 @@
       "acronym": "EGU27",
       "organizer": "European Geosciences Union",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Natural Hazards", "Ionosphere / TEC", "Hydrology", "Atmospheric", "Planetary"],
+      "subfields": [
+        "Solid Earth",
+        "Seismology",
+        "Geodesy",
+        "Natural Hazards",
+        "Ionosphere / TEC",
+        "Hydrology",
+        "Atmospheric",
+        "Planetary"
+      ],
       "start_date": "2027-04-04",
       "end_date": "2027-04-09",
       "location": "Vienna, Austria",
@@ -21,13 +30,13 @@
       "submission_fees": {
         "membership_required": "Yes",
         "membership_note": "First authors must be active EGU members for the calendar year (can join/renew during submission).",
-        "abstract_fee": "€50 per abstract (APC, separate from registration)"
+        "abstract_fee": "\u20ac50 per abstract (APC, separate from registration)"
       },
       "grants": [
         {
           "title": "EGU Travel Support (Roland Schlich)",
           "eligibility": "Early-career scientists (ECS) and researchers from low- and middle-income countries (LMICs) who are first authors.",
-          "coverage": "Registration fee waiver, abstract processing charge refund, and up to €400 travel contribution."
+          "coverage": "Registration fee waiver, abstract processing charge refund, and up to \u20ac400 travel contribution."
         },
         {
           "title": "Accessibility & Inclusivity Waivers",
@@ -48,7 +57,12 @@
       "acronym": "SAGEEP 2027",
       "organizer": "EEGS",
       "category": "Near-Surface & Applied",
-      "subfields": ["Near-Surface", "Engineering", "Environmental", "Munitions Response"],
+      "subfields": [
+        "Near-Surface",
+        "Engineering",
+        "Environmental",
+        "Munitions Response"
+      ],
       "start_date": "2027-04-11",
       "end_date": "2027-04-15",
       "location": "Nashville, TN, USA",
@@ -79,7 +93,11 @@
       "acronym": "SSA 2027",
       "organizer": "Seismological Society of America",
       "category": "Seismology",
-      "subfields": ["Seismology", "Earthquake Hazards", "Tectonics"],
+      "subfields": [
+        "Seismology",
+        "Earthquake Hazards",
+        "Tectonics"
+      ],
       "start_date": "2027-04-20",
       "end_date": "2027-04-24",
       "location": "Seattle, WA, USA",
@@ -110,7 +128,14 @@
       "acronym": "JpGU 2027",
       "organizer": "Japan Geoscience Union",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Space & Planetary", "Ionosphere / TEC", "Natural Hazards", "Atmospheric", "Biogeosciences"],
+      "subfields": [
+        "Solid Earth",
+        "Space & Planetary",
+        "Ionosphere / TEC",
+        "Natural Hazards",
+        "Atmospheric",
+        "Biogeosciences"
+      ],
       "start_date": "2027-05-23",
       "end_date": "2027-05-28",
       "location": "Chiba, Japan",
@@ -141,7 +166,12 @@
       "acronym": "EAGE Annual 2027",
       "organizer": "European Association of Geoscientists and Engineers",
       "category": "Exploration & Applied",
-      "subfields": ["Exploration", "Seismic Imaging", "Energy Transition", "Subsurface"],
+      "subfields": [
+        "Exploration",
+        "Seismic Imaging",
+        "Energy Transition",
+        "Subsurface"
+      ],
       "start_date": "2027-05-31",
       "end_date": "2027-06-03",
       "location": "Amsterdam, Netherlands",
@@ -154,14 +184,14 @@
       },
       "submission_fees": {
         "membership_required": "Optional",
-        "membership_note": "EAGE Student Membership is €25/yr (sponsored 1st-year options via Student Fund) and gives major registration discounts.",
+        "membership_note": "EAGE Student Membership is \u20ac25/yr (sponsored 1st-year options via Student Fund) and gives major registration discounts.",
         "abstract_fee": "No separate abstract fee; registration required upon acceptance"
       },
       "grants": [
         {
           "title": "EAGE Student Fund & PACE Grants",
           "eligibility": "Students and active geoscientists (PACE) lacking full institutional funding.",
-          "coverage": "Travel/participation grants and subsidized €25 student membership."
+          "coverage": "Travel/participation grants and subsidized \u20ac25 student membership."
         },
         {
           "title": "Economic Hardship Programme & Fee Waivers",
@@ -177,7 +207,16 @@
       "acronym": "IUGG 2027",
       "organizer": "International Union of Geodesy and Geophysics",
       "category": "General Geophysics",
-      "subfields": ["Geodesy", "Seismology", "Geomagnetism", "Ionosphere / TEC", "Natural Hazards", "Volcanology", "Hydrology", "Cryosphere"],
+      "subfields": [
+        "Geodesy",
+        "Seismology",
+        "Geomagnetism",
+        "Ionosphere / TEC",
+        "Natural Hazards",
+        "Volcanology",
+        "Hydrology",
+        "Cryosphere"
+      ],
       "start_date": "2027-07-16",
       "end_date": "2027-07-22",
       "location": "Incheon, Republic of Korea",
@@ -208,7 +247,16 @@
       "acronym": "AOGS 2027",
       "organizer": "Asia Oceania Geosciences Society",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Solar-Terrestrial", "Ionosphere / TEC", "Natural Hazards", "Hydrology", "Ocean Sciences", "Atmospheric", "Planetary"],
+      "subfields": [
+        "Solid Earth",
+        "Solar-Terrestrial",
+        "Ionosphere / TEC",
+        "Natural Hazards",
+        "Hydrology",
+        "Ocean Sciences",
+        "Atmospheric",
+        "Planetary"
+      ],
       "start_date": "2027-07-25",
       "end_date": "2027-07-30",
       "location": "Singapore",
@@ -244,7 +292,12 @@
       "acronym": "IMAGE 2027",
       "organizer": "SEG & AAPG",
       "category": "Exploration & Applied",
-      "subfields": ["Exploration Geophysics", "Seismic", "Reservoir", "Energy"],
+      "subfields": [
+        "Exploration Geophysics",
+        "Seismic",
+        "Reservoir",
+        "Energy"
+      ],
       "start_date": "2027-08-30",
       "end_date": "2027-09-02",
       "location": "Houston, TX, USA",
@@ -280,7 +333,13 @@
       "acronym": "EAGE NSG 2027",
       "organizer": "EAGE",
       "category": "Near-Surface & Applied",
-      "subfields": ["Near-Surface", "Mineral Exploration", "Infrastructure", "UXO", "Hydrogeophysics"],
+      "subfields": [
+        "Near-Surface",
+        "Mineral Exploration",
+        "Infrastructure",
+        "UXO",
+        "Hydrogeophysics"
+      ],
       "start_date": "2027-09-12",
       "end_date": "2027-09-16",
       "location": "Prague, Czech Republic",
@@ -293,7 +352,7 @@
       },
       "submission_fees": {
         "membership_required": "Optional",
-        "membership_note": "EAGE student membership is €25/yr and provides discounted conference registration.",
+        "membership_note": "EAGE student membership is \u20ac25/yr and provides discounted conference registration.",
         "abstract_fee": "No separate abstract fee; registration required upon acceptance"
       },
       "grants": [
@@ -311,7 +370,16 @@
       "acronym": "AGU27",
       "organizer": "American Geophysical Union",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Tectonophysics", "Natural Hazards", "Space Physics & TEC", "Planetary", "Climate"],
+      "subfields": [
+        "Solid Earth",
+        "Seismology",
+        "Geodesy",
+        "Tectonophysics",
+        "Natural Hazards",
+        "Space Physics & TEC",
+        "Planetary",
+        "Climate"
+      ],
       "start_date": "2027-12-13",
       "end_date": "2027-12-17",
       "location": "Washington, D.C., USA",
@@ -352,10 +420,15 @@
       "acronym": "IAS 2027",
       "organizer": "International Association of Sedimentologists",
       "category": "General Geology & Geochemistry",
-      "subfields": ["Sedimentology", "Stratigraphy", "Basin Analysis", "Paleoclimate"],
+      "subfields": [
+        "Sedimentology",
+        "Stratigraphy",
+        "Basin Analysis",
+        "Paleoclimate"
+      ],
       "start_date": "2027-06-14",
       "end_date": "2027-06-16",
-      "location": "Çeşme – İzmir, Türkiye",
+      "location": "\u00c7e\u015fme \u2013 \u0130zmir, T\u00fcrkiye",
       "format": "In-Person",
       "website": "https://ias2027izmir.org/",
       "deadlines": {
@@ -383,7 +456,13 @@
       "acronym": "Goldschmidt 2027",
       "organizer": "Geochemical Society & EAG",
       "category": "General Geology & Geochemistry",
-      "subfields": ["Geochemistry", "Petrology", "Mineralogy", "Earth Evolution", "Geobiology"],
+      "subfields": [
+        "Geochemistry",
+        "Petrology",
+        "Mineralogy",
+        "Earth Evolution",
+        "Geobiology"
+      ],
       "start_date": "2027-07-11",
       "end_date": "2027-07-16",
       "location": "Paris, France",
@@ -414,10 +493,16 @@
       "acronym": "GSA 2027",
       "organizer": "Geological Society of America",
       "category": "General Geology & Geochemistry",
-      "subfields": ["Structural Geology", "Tectonics", "Stratigraphy", "Hydrogeology", "Petrology"],
+      "subfields": [
+        "Structural Geology",
+        "Tectonics",
+        "Stratigraphy",
+        "Hydrogeology",
+        "Petrology"
+      ],
       "start_date": "2027-10-16",
       "end_date": "2027-10-20",
-      "location": "Montréal, Québec, Canada",
+      "location": "Montr\u00e9al, Qu\u00e9bec, Canada",
       "format": "In-Person",
       "website": "https://www.geosociety.org/",
       "deadlines": {
@@ -447,7 +532,7 @@
           "coverage": "Meeting registration waiver."
         }
       ],
-      "notes": "Technical program runs Oct 17–20; opening reception Oct 16, 2027."
+      "notes": "Technical program runs Oct 17\u201320; opening reception Oct 16, 2027."
     },
     {
       "id": "igc-2028",
@@ -455,7 +540,13 @@
       "acronym": "IGC 2028",
       "organizer": "IUGS",
       "category": "General Geology & Geochemistry",
-      "subfields": ["All Geosciences", "Tectonics", "Mineral Resources", "Geohazards", "Stratigraphy"],
+      "subfields": [
+        "All Geosciences",
+        "Tectonics",
+        "Mineral Resources",
+        "Geohazards",
+        "Stratigraphy"
+      ],
       "start_date": "2028-08-12",
       "end_date": "2028-08-20",
       "location": "Calgary, Canada",
@@ -486,7 +577,13 @@
       "acronym": "SnT2027",
       "organizer": "CTBTO Preparatory Commission",
       "category": "Disasters, Hazards & TEC",
-      "subfields": ["Seismology", "Infrasound", "Ionospheric / Atmospheric Coupling", "AI / Machine Learning", "Natural Hazards"],
+      "subfields": [
+        "Seismology",
+        "Infrasound",
+        "Ionospheric / Atmospheric Coupling",
+        "AI / Machine Learning",
+        "Natural Hazards"
+      ],
       "start_date": "2027-09-28",
       "end_date": "2027-10-01",
       "location": "Vienna, Austria",
@@ -517,7 +614,13 @@
       "acronym": "AT-RASC 2027",
       "organizer": "International Union of Radio Science (URSI)",
       "category": "Disasters, Hazards & TEC",
-      "subfields": ["Ionosphere & TEC", "Seismo-Ionospheric Coupling", "Space Weather", "GNSS Remote Sensing", "Radio Propagation"],
+      "subfields": [
+        "Ionosphere & TEC",
+        "Seismo-Ionospheric Coupling",
+        "Space Weather",
+        "GNSS Remote Sensing",
+        "Radio Propagation"
+      ],
       "start_date": "2027-05-23",
       "end_date": "2027-05-28",
       "location": "Gran Canaria, Spain",
@@ -531,7 +634,7 @@
       "submission_fees": {
         "membership_required": "No",
         "membership_note": "No URSI membership required to submit a paper or apply for the Young Scientist Award.",
-        "abstract_fee": "Check portal (2–4 page summary paper)"
+        "abstract_fee": "Check portal (2\u20134 page summary paper)"
       },
       "grants": [
         {
@@ -548,7 +651,13 @@
       "acronym": "IGARSS 2027",
       "organizer": "IEEE GRSS",
       "category": "Disasters, Hazards & TEC",
-      "subfields": ["Natural Hazards & Disasters", "GNSS-R & Ionosphere TEC", "Remote Sensing", "AI / Machine Learning", "Earthquake & Deformation"],
+      "subfields": [
+        "Natural Hazards & Disasters",
+        "GNSS-R & Ionosphere TEC",
+        "Remote Sensing",
+        "AI / Machine Learning",
+        "Earthquake & Deformation"
+      ],
       "start_date": "2027-07-11",
       "end_date": "2027-07-16",
       "location": "Reykjavik, Iceland",
@@ -579,7 +688,12 @@
       "acronym": "IDRiM 2027",
       "organizer": "IDRiM Society & BNU Zhuhai",
       "category": "Disasters, Hazards & TEC",
-      "subfields": ["Disaster Risk Reduction", "Natural Hazards", "Earthquake & Multi-Hazard Resilience", "Early Warning Systems"],
+      "subfields": [
+        "Disaster Risk Reduction",
+        "Natural Hazards",
+        "Earthquake & Multi-Hazard Resilience",
+        "Early Warning Systems"
+      ],
       "start_date": "2027-08-22",
       "end_date": "2027-08-27",
       "location": "Zhuhai, China",
@@ -610,7 +724,12 @@
       "acronym": "ESWW 2027",
       "organizer": "ESWW Programme Committee",
       "category": "Disasters, Hazards & TEC",
-      "subfields": ["Space Weather Hazards", "Ionosphere & GNSS TEC", "ML Forecasting", "Geomagnetic Storms"],
+      "subfields": [
+        "Space Weather Hazards",
+        "Ionosphere & GNSS TEC",
+        "ML Forecasting",
+        "Geomagnetic Storms"
+      ],
       "start_date": "2027-11-22",
       "end_date": "2027-11-26",
       "location": "Dublin, Ireland",
@@ -641,7 +760,11 @@
       "acronym": "COSPAR 2027",
       "organizer": "COSPAR",
       "category": "Disasters, Hazards & TEC",
-      "subfields": ["Space & Ionospheric Science", "GNSS & Earth Observation", "Capacity Building"],
+      "subfields": [
+        "Space & Ionospheric Science",
+        "GNSS & Earth Observation",
+        "Capacity Building"
+      ],
       "start_date": "2027-09-13",
       "end_date": "2027-09-17",
       "location": "Suzhou, China",
@@ -672,10 +795,15 @@
       "acronym": "ICTP GNSS-ML 2027",
       "organizer": "ICTP (Abdus Salam International Centre for Theoretical Physics)",
       "category": "Funded Workshops & Schools",
-      "subfields": ["GNSS TEC", "Ionospheric Modelling", "Machine Learning", "Space Weather"],
+      "subfields": [
+        "GNSS TEC",
+        "Ionospheric Modelling",
+        "Machine Learning",
+        "Space Weather"
+      ],
       "start_date": "2027-10-19",
       "end_date": "2027-10-28",
-      "location": "Abidjan, Côte d'Ivoire",
+      "location": "Abidjan, C\u00f4te d'Ivoire",
       "format": "In-Person",
       "website": "https://indico.ictp.it/",
       "deadlines": {
@@ -695,7 +823,7 @@
           "coverage": "No registration fee + full/partial airfare, local accommodation, and daily living stipend."
         }
       ],
-      "notes": "Direct fit for ML quiet-ionosphere & GNSS TEC modelling. Monitor indico.ictp.it for SMR 4399 application opening (~4–6 months prior)."
+      "notes": "Direct fit for ML quiet-ionosphere & GNSS TEC modelling. Monitor indico.ictp.it for SMR 4399 application opening (~4\u20136 months prior)."
     },
     {
       "id": "ictp-lithosphere-eq-2027",
@@ -703,7 +831,12 @@
       "acronym": "ICTP Earthquakes 2027",
       "organizer": "ICTP (Earth System Physics)",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Seismology", "Earthquake Source", "Lithospheric Structure", "Volcanoes & Geohazards"],
+      "subfields": [
+        "Seismology",
+        "Earthquake Source",
+        "Lithospheric Structure",
+        "Volcanoes & Geohazards"
+      ],
       "start_date": "2027-10-18",
       "end_date": "2027-10-29",
       "location": "Trieste, Italy",
@@ -734,7 +867,12 @@
       "acronym": "NHC Workshop 2027",
       "organizer": "Natural Hazards Center (CU Boulder)",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Natural Hazards", "Disaster Risk Reduction", "Earthquake & Climate Hazards", "Early Warning"],
+      "subfields": [
+        "Natural Hazards",
+        "Disaster Risk Reduction",
+        "Earthquake & Climate Hazards",
+        "Early Warning"
+      ],
       "start_date": "2027-06-13",
       "end_date": "2027-06-16",
       "location": "Boulder, CO, USA",
@@ -765,7 +903,12 @@
       "acronym": "CODATA-RDA 2027",
       "organizer": "CODATA, RDA & ICTP",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Research Data Science", "Machine Learning", "Computational Geophysics", "Open Science"],
+      "subfields": [
+        "Research Data Science",
+        "Machine Learning",
+        "Computational Geophysics",
+        "Open Science"
+      ],
       "start_date": "2027-07-19",
       "end_date": "2027-07-30",
       "location": "Trieste, Italy",
@@ -788,7 +931,7 @@
           "coverage": "No registration fee + travel airfare, accommodation, and living stipends at ICTP Trieste."
         }
       ],
-      "notes": "Flagship July–August 2027 data science & ML training school (exact dates confirmed on datascienceschools.org / indico.ictp.it)."
+      "notes": "Flagship July\u2013August 2027 data science & ML training school (exact dates confirmed on datascienceschools.org / indico.ictp.it)."
     },
     {
       "id": "epos-geoinquire-2027",
@@ -796,7 +939,12 @@
       "acronym": "EPOS / Geo-INQUIRE 2027",
       "organizer": "EPOS / GFZ / Horizon Europe",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Seismology", "Geohazards", "Surface-to-Atmosphere Coupling", "HPC & Data Tools"],
+      "subfields": [
+        "Seismology",
+        "Geohazards",
+        "Surface-to-Atmosphere Coupling",
+        "HPC & Data Tools"
+      ],
       "start_date": "2027-06-15",
       "end_date": "2027-09-15",
       "location": "Europe (Various / GFZ Potsdam)",
@@ -819,7 +967,7 @@
           "coverage": "Free school tuition + competitive grants covering international airfare and local accommodation."
         }
       ],
-      "notes": "Summer window (June–Sept 2027). Covers seismology, tsunami/geohazards, and solid-earth to atmosphere data integration. Check events.epos-eu.org and geo-inquire.eu."
+      "notes": "Summer window (June\u2013Sept 2027). Covers seismology, tsunami/geohazards, and solid-earth to atmosphere data integration. Check events.epos-eu.org and geo-inquire.eu."
     },
     {
       "id": "earthscope-workshops-2027",
@@ -827,7 +975,12 @@
       "acronym": "EarthScope 2027",
       "organizer": "EarthScope Consortium (NSF NGF)",
       "category": "Funded Workshops & Schools",
-      "subfields": ["GNSS & Geodesy", "Seismology", "GMT / PyGMT", "InSAR & Strain"],
+      "subfields": [
+        "GNSS & Geodesy",
+        "Seismology",
+        "GMT / PyGMT",
+        "InSAR & Strain"
+      ],
       "start_date": "2027-05-01",
       "end_date": "2027-10-31",
       "location": "USA / Virtual",
@@ -858,7 +1011,12 @@
       "acronym": "Heliophysics School 2027",
       "organizer": "NASA Living With a Star & UCAR CPAESS",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Ionosphere & TEC", "Space Weather", "Solar-Terrestrial Coupling", "Magnetosphere"],
+      "subfields": [
+        "Ionosphere & TEC",
+        "Space Weather",
+        "Solar-Terrestrial Coupling",
+        "Magnetosphere"
+      ],
       "start_date": "2027-07-20",
       "end_date": "2027-07-28",
       "location": "Boulder, CO, USA",
@@ -889,7 +1047,12 @@
       "acronym": "Erice Geophysics 2027",
       "organizer": "Ettore Majorana Foundation & Centre for Scientific Culture",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Seismology", "Earthquake Cycle", "Fault Mechanics", "Geohazards"],
+      "subfields": [
+        "Seismology",
+        "Earthquake Cycle",
+        "Fault Mechanics",
+        "Geohazards"
+      ],
       "start_date": "2027-06-27",
       "end_date": "2027-07-01",
       "location": "Erice, Sicily, Italy",
@@ -920,7 +1083,12 @@
       "acronym": "CEDAR 2027",
       "organizer": "NSF CEDAR & UCAR CPAESS",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Ionosphere & TEC", "Atmosphere-Ionosphere Coupling", "Space Weather", "ML & Data Assimilation"],
+      "subfields": [
+        "Ionosphere & TEC",
+        "Atmosphere-Ionosphere Coupling",
+        "Space Weather",
+        "ML & Data Assimilation"
+      ],
       "start_date": "2027-06-20",
       "end_date": "2027-06-25",
       "location": "USA (TBA)",
@@ -951,7 +1119,12 @@
       "acronym": "UNOOSA / ICG 2027",
       "organizer": "UN Office for Outer Space Affairs (UNOOSA / ICG / ISWI)",
       "category": "Funded Workshops & Schools",
-      "subfields": ["GNSS & Ionosphere TEC", "Early Warning (EW4All)", "Disaster Risk Reduction", "Space Weather"],
+      "subfields": [
+        "GNSS & Ionosphere TEC",
+        "Early Warning (EW4All)",
+        "Disaster Risk Reduction",
+        "Space Weather"
+      ],
       "start_date": "2027-04-01",
       "end_date": "2027-11-30",
       "location": "Global (Rolling UN Venues)",
@@ -982,7 +1155,12 @@
       "acronym": "COSPAR CBW 2027",
       "organizer": "COSPAR Panel on Capacity Building",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Ionosphere & Space Weather", "Earth Observation", "GNSS & Remote Sensing", "Data Analysis"],
+      "subfields": [
+        "Ionosphere & Space Weather",
+        "Earth Observation",
+        "GNSS & Remote Sensing",
+        "Data Analysis"
+      ],
       "start_date": "2027-03-01",
       "end_date": "2027-11-30",
       "location": "Regional Hosts (Developing Nations)",
@@ -995,7 +1173,7 @@
       },
       "submission_fees": {
         "membership_required": "No",
-        "membership_note": "Intensive 1–2 week hands-on workshops for PhDs and young scientists from developing countries.",
+        "membership_note": "Intensive 1\u20132 week hands-on workshops for PhDs and young scientists from developing countries.",
         "abstract_fee": "Free (No registration fee)"
       },
       "grants": [
@@ -1013,7 +1191,12 @@
       "acronym": "CIG 2027",
       "organizer": "Computational Infrastructure for Geodynamics (CIG)",
       "category": "Funded Workshops & Schools",
-      "subfields": ["Computational Geodynamics", "Tectonics & Faults", "Seismic Modeling", "ASPECT / PyLith"],
+      "subfields": [
+        "Computational Geodynamics",
+        "Tectonics & Faults",
+        "Seismic Modeling",
+        "ASPECT / PyLith"
+      ],
       "start_date": "2027-06-01",
       "end_date": "2027-08-31",
       "location": "USA / Hybrid",

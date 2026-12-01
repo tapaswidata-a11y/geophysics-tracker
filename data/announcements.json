@@ -44,6 +44,42 @@
       "summary": "Abstract submissions and registration for the 39th International Meeting of Sedimentology open Nov 30, 2026, with IAS Student Travel Grants following.",
       "link": "https://ias2027izmir.org/",
       "emailed": false
+    },
+    {
+      "id": "ann-2026-12-01-igarss",
+      "date": "2026-12-01",
+      "conference_id": "igarss-2027",
+      "title": "IEEE IGARSS 2027 Abstracts & Travel Grants Close Jan 11, 2027",
+      "summary": "Submit papers on natural hazards, GNSS/TEC remote sensing, and ML along with IEEE GRSS travel support applications by January 11, 2027.",
+      "link": "https://www.grss-ieee.org/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-12-01-atrasc",
+      "date": "2026-12-01",
+      "conference_id": "ursi-atrasc-2027",
+      "title": "URSI AT-RASC 2027 (TEC/Ionosphere) & Young Scientist Award Due Jan 18, 2027",
+      "summary": "Paper submissions and Young Scientist Award applications (free registration, lodging, and partial travel grant) for Gran Canaria close January 18, 2027.",
+      "link": "https://www.atrasc.com/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-12-01-snt2027",
+      "date": "2026-12-01",
+      "conference_id": "ctbto-snt-2027",
+      "title": "CTBTO SnT2027 Abstract Portal Opens Dec 10 — Full UN Travel Grants Available",
+      "summary": "Abstract submissions and financial support requests (airfare + DSA) for Vienna (Sep 28–Oct 1, 2027) open December 10, 2026 and close March 15, 2027.",
+      "link": "https://www.ctbto.org/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-12-01-ictp-gnss-ml",
+      "date": "2026-12-01",
+      "conference_id": "ictp-gnss-ml-2027",
+      "title": "ICTP 2027 Funded Workshops Announced (GNSS-ML Ionosphere & Earthquakes)",
+      "summary": "Two fully funded ICTP 2027 events added: GNSS Data & ML for Ionospheric/Space Weather Modelling (Oct 19–28) and Lithospheric Structure & Earthquakes (Oct 18–29, Trieste).",
+      "link": "https://indico.ictp.it/",
+      "emailed": false
     }
   ]
 }

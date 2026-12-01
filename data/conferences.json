@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "conferences": [
     {
       "id": "egu-2027",
@@ -479,6 +479,378 @@
         }
       ],
       "notes": "Held once every 4 years ('Olympics of Earth Sciences'). Theme: 'Geosciences for Humanity'."
+    },
+    {
+      "id": "ctbto-snt-2027",
+      "name": "CTBT: Science and Technology Conference 2027 (SnT2027)",
+      "acronym": "SnT2027",
+      "organizer": "CTBTO Preparatory Commission",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": ["Seismology", "Infrasound", "Ionospheric / Atmospheric Coupling", "AI / Machine Learning", "Natural Hazards"],
+      "start_date": "2027-09-28",
+      "end_date": "2027-10-01",
+      "location": "Vienna, Austria",
+      "format": "Hybrid",
+      "website": "https://www.ctbto.org/",
+      "deadlines": {
+        "abstract": "2027-03-15",
+        "travel_grant": "2027-03-15",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to global researchers via CTBTO Indico portal; no membership required.",
+        "abstract_fee": "Free (No abstract or registration fee)"
+      },
+      "grants": [
+        {
+          "title": "CTBTO Financial Support (UN Airfare + Daily Subsistence Allowance)",
+          "eligibility": "Authors with accepted abstracts, prioritizing developing countries and early-career scientists.",
+          "coverage": "Round-trip economy airfare + partial or full Daily Subsistence Allowance (DSA) for accommodation and meals."
+        }
+      ],
+      "notes": "Flagship multidisciplinary conference with a dedicated AI theme. Request financial support during registration/abstract submission before March 15, 2027."
+    },
+    {
+      "id": "ursi-atrasc-2027",
+      "name": "5th URSI Atlantic Radio Science Conference (AT-RASC 2027)",
+      "acronym": "AT-RASC 2027",
+      "organizer": "International Union of Radio Science (URSI)",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": ["Ionosphere & TEC", "Seismo-Ionospheric Coupling", "Space Weather", "GNSS Remote Sensing", "Radio Propagation"],
+      "start_date": "2027-05-23",
+      "end_date": "2027-05-28",
+      "location": "Gran Canaria, Spain",
+      "format": "In-Person",
+      "website": "https://www.atrasc.com/",
+      "deadlines": {
+        "abstract": "2027-01-18",
+        "travel_grant": "2027-01-18",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "No URSI membership required to submit a paper or apply for the Young Scientist Award.",
+        "abstract_fee": "Check portal (2–4 page summary paper)"
+      },
+      "grants": [
+        {
+          "title": "URSI Young Scientist Award (YSA) & Travel Support",
+          "eligibility": "Principal authors under 35 years old with an accepted paper; open globally including developing nations.",
+          "coverage": "Free conference registration + local board & lodging + partial travel grant/subsidy."
+        }
+      ],
+      "notes": "Ideal venue for GNSS Total Electron Content (TEC), ionospheric variability, and seismo-ionospheric precursor studies (URSI Commission G & H)."
+    },
+    {
+      "id": "igarss-2027",
+      "name": "IEEE IGARSS 2027 (International Geoscience and Remote Sensing Symposium)",
+      "acronym": "IGARSS 2027",
+      "organizer": "IEEE GRSS",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": ["Natural Hazards & Disasters", "GNSS-R & Ionosphere TEC", "Remote Sensing", "AI / Machine Learning", "Earthquake & Deformation"],
+      "start_date": "2027-07-11",
+      "end_date": "2027-07-16",
+      "location": "Reykjavik, Iceland",
+      "format": "In-Person",
+      "website": "https://www.grss-ieee.org/",
+      "deadlines": {
+        "abstract": "2027-01-11",
+        "travel_grant": "2027-01-11",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "IEEE membership not required to submit, though IEEE GRSS members get discounted registration and priority for travel support.",
+        "abstract_fee": "No submission fee (paid registration required upon acceptance)"
+      },
+      "grants": [
+        {
+          "title": "IEEE GRSS Travel Support & Student Paper Competition (SPC)",
+          "eligibility": "Student/early-career authors and researchers from developing countries with accepted papers.",
+          "coverage": "Travel grants and registration subsidies to offset airfare and attendance costs."
+        }
+      ],
+      "notes": "Theme: 'Global Vision for a Changing Planet'. Strong track on disaster monitoring, satellite/GNSS remote sensing, and ML."
+    },
+    {
+      "id": "idrim-2027",
+      "name": "IDRiM 2027 (17th Conference of the International Society for Integrated Disaster Risk Management)",
+      "acronym": "IDRiM 2027",
+      "organizer": "IDRiM Society & BNU Zhuhai",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": ["Disaster Risk Reduction", "Natural Hazards", "Earthquake & Multi-Hazard Resilience", "Early Warning Systems"],
+      "start_date": "2027-08-22",
+      "end_date": "2027-08-27",
+      "location": "Zhuhai, China",
+      "format": "In-Person",
+      "website": "https://idrim.org/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to disaster risk researchers; IDRiM membership offers reduced registration.",
+        "abstract_fee": "Check portal"
+      },
+      "grants": [
+        {
+          "title": "IDRiM Young Scientists Session (YSS) Awards & Travel Subsidies",
+          "eligibility": "PhD students and early-career researchers presenting in the Young Scientists Session.",
+          "coverage": "Travel subsidies, registration support, and invitation/funding for top YSS awardees."
+        }
+      ],
+      "notes": "Theme: 'Disaster Risk Science for resilient urban transformation in a changing climate'."
+    },
+    {
+      "id": "esww-2027",
+      "name": "European Space Weather Week (ESWW 2027)",
+      "acronym": "ESWW 2027",
+      "organizer": "ESWW Programme Committee",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": ["Space Weather Hazards", "Ionosphere & GNSS TEC", "ML Forecasting", "Geomagnetic Storms"],
+      "start_date": "2027-11-22",
+      "end_date": "2027-11-26",
+      "location": "Dublin, Ireland",
+      "format": "Hybrid",
+      "website": "https://www.eswan.eu/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to the global space weather and ionospheric community.",
+        "abstract_fee": "No abstract submission fee"
+      },
+      "grants": [
+        {
+          "title": "ESWW Early-Career & Developing Country Travel Support",
+          "eligibility": "Students and early-career researchers (check 2027 call for exact regional/Sponsorship criteria).",
+          "coverage": "Registration waivers and partial travel/accommodation stipends."
+        }
+      ],
+      "notes": "Premier European conference for quiet-ionosphere modelling, TEC anomalies, and space weather hazard impacts."
+    },
+    {
+      "id": "cospar-symp-2027",
+      "name": "7th COSPAR Symposium 2027",
+      "acronym": "COSPAR 2027",
+      "organizer": "COSPAR",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": ["Space & Ionospheric Science", "GNSS & Earth Observation", "Capacity Building"],
+      "start_date": "2027-09-13",
+      "end_date": "2027-09-17",
+      "location": "Suzhou, China",
+      "format": "In-Person",
+      "website": "https://cosparhq.cnes.fr/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": "2027-03-31",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to international researchers; COSPAR Associates receive discounted fees.",
+        "abstract_fee": "Check 2027 symposium circular"
+      },
+      "grants": [
+        {
+          "title": "COSPAR Capacity Building Fellowship & LOC Student Travel Grants",
+          "eligibility": "Young scientists from developing countries (Fellowship requires prior COSPAR Capacity-Building Workshop attendance).",
+          "coverage": "Travel, lodging, and registration support."
+        }
+      ],
+      "notes": "COSPAR Capacity Building Fellowship applications typically close around March 31; check symposium portal for abstract-linked LOC travel grants."
+    },
+    {
+      "id": "ictp-gnss-ml-2027",
+      "name": "ICTP Workshop on GNSS Data and Machine Learning for Ionospheric Monitoring, Modelling & Space Weather (SMR 4399)",
+      "acronym": "ICTP GNSS-ML 2027",
+      "organizer": "ICTP (Abdus Salam International Centre for Theoretical Physics)",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["GNSS TEC", "Ionospheric Modelling", "Machine Learning", "Space Weather"],
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-28",
+      "location": "Abidjan, Côte d'Ivoire",
+      "format": "In-Person",
+      "website": "https://indico.ictp.it/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "No membership required; apply directly via ICTP Indico portal when call opens.",
+        "abstract_fee": "Free (No registration or application fee)"
+      },
+      "grants": [
+        {
+          "title": "ICTP Full Travel, Accommodation & Subsistence Grants",
+          "eligibility": "PhD students, postdocs, and researchers from developing countries (including India) working on GNSS/TEC and ML.",
+          "coverage": "No registration fee + full/partial airfare, local accommodation, and daily living stipend."
+        }
+      ],
+      "notes": "Direct fit for ML quiet-ionosphere & GNSS TEC modelling. Monitor indico.ictp.it for SMR 4399 application opening (~4–6 months prior)."
+    },
+    {
+      "id": "ictp-lithosphere-eq-2027",
+      "name": "ICTP Conference on Lithospheric Structure and Source: Earthquakes and Volcanoes (SMR 4396)",
+      "acronym": "ICTP Earthquakes 2027",
+      "organizer": "ICTP (Earth System Physics)",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Seismology", "Earthquake Source", "Lithospheric Structure", "Volcanoes & Geohazards"],
+      "start_date": "2027-10-18",
+      "end_date": "2027-10-29",
+      "location": "Trieste, Italy",
+      "format": "In-Person",
+      "website": "https://indico.ictp.it/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to international applicants via ICTP Indico portal.",
+        "abstract_fee": "Free (No registration fee)"
+      },
+      "grants": [
+        {
+          "title": "ICTP Developing Country Travel & Lodging Support",
+          "eligibility": "Early-career scientists, PhD students, and researchers from developing nations.",
+          "coverage": "Zero registration fee + travel grant, on-campus/local accommodation, and subsistence allowance."
+        }
+      ],
+      "notes": "Hosted at ICTP Kastler Lecture Hall, Trieste. Ideal for seismology, receiver functions, tomography, and earthquake hazard researchers."
+    },
+    {
+      "id": "nhc-workshop-2027",
+      "name": "52nd Annual Natural Hazards Research and Applications Workshop",
+      "acronym": "NHC Workshop 2027",
+      "organizer": "Natural Hazards Center (CU Boulder)",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Natural Hazards", "Disaster Risk Reduction", "Earthquake & Climate Hazards", "Early Warning"],
+      "start_date": "2027-06-13",
+      "end_date": "2027-06-16",
+      "location": "Boulder, CO, USA",
+      "format": "In-Person",
+      "website": "https://hazards.colorado.edu/workshop/2027",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": "2027-01-31",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "No membership required; competitive student/practitioner awards available.",
+        "abstract_fee": "No abstract fee (poster/session proposals)"
+      },
+      "grants": [
+        {
+          "title": "Mary Fran Myers Scholarship & NHC Student Travel Awards",
+          "eligibility": "Graduate students, early-career researchers, and practitioners from under-resourced institutions.",
+          "coverage": "Full registration waiver + travel, airfare, and lodging stipend for Boulder workshop."
+        }
+      ],
+      "notes": "Scholarship/award applications historically close in late January; check hazards.colorado.edu for exact 2027 cutoff."
+    },
+    {
+      "id": "codata-rda-2027",
+      "name": "CODATA-RDA School of Research Data Science (2027)",
+      "acronym": "CODATA-RDA 2027",
+      "organizer": "CODATA, RDA & ICTP",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Research Data Science", "Machine Learning", "Computational Geophysics", "Open Science"],
+      "start_date": "2027-07-19",
+      "end_date": "2027-07-30",
+      "location": "Trieste, Italy",
+      "format": "Hybrid",
+      "website": "https://www.datascienceschools.org/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to early-career researchers across all scientific disciplines.",
+        "abstract_fee": "Free (No registration fee)"
+      },
+      "grants": [
+        {
+          "title": "ICTP / CODATA-RDA Full Travel & Subsistence Grants",
+          "eligibility": "Early-career researchers and PhD students from LMICs (including India).",
+          "coverage": "No registration fee + travel airfare, accommodation, and living stipends at ICTP Trieste."
+        }
+      ],
+      "notes": "Flagship July–August 2027 data science & ML training school (exact dates confirmed on datascienceschools.org / indico.ictp.it)."
+    },
+    {
+      "id": "epos-geoinquire-2027",
+      "name": "EPOS & Geo-INQUIRE Summer Schools & Training Workshops (2027)",
+      "acronym": "EPOS / Geo-INQUIRE 2027",
+      "organizer": "EPOS / GFZ / Horizon Europe",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Seismology", "Geohazards", "Surface-to-Atmosphere Coupling", "HPC & Data Tools"],
+      "start_date": "2027-06-15",
+      "end_date": "2027-09-15",
+      "location": "Europe (Various / GFZ Potsdam)",
+      "format": "In-Person",
+      "website": "https://www.geo-inquire.eu/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to PhD students and PostDocs globally; apply per training call.",
+        "abstract_fee": "Free (No tuition or registration fee)"
+      },
+      "grants": [
+        {
+          "title": "Geo-INQUIRE / EPOS / EGU Co-Sponsored Travel Grants",
+          "eligibility": "Accepted PhD students and early-career postdocs lacking institutional travel budgets.",
+          "coverage": "Free school tuition + competitive grants covering international airfare and local accommodation."
+        }
+      ],
+      "notes": "Summer window (June–Sept 2027). Covers seismology, tsunami/geohazards, and solid-earth to atmosphere data integration. Check events.epos-eu.org and geo-inquire.eu."
+    },
+    {
+      "id": "earthscope-workshops-2027",
+      "name": "EarthScope Consortium Technical Short Courses & Community Workshops (2027)",
+      "acronym": "EarthScope 2027",
+      "organizer": "EarthScope Consortium (NSF NGF)",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["GNSS & Geodesy", "Seismology", "GMT / PyGMT", "InSAR & Strain"],
+      "start_date": "2027-05-01",
+      "end_date": "2027-10-31",
+      "location": "USA / Virtual",
+      "format": "Hybrid",
+      "website": "https://www.earthscope.org/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to global geophysics students and researchers.",
+        "abstract_fee": "Free (Technical short courses & community workshops)"
+      },
+      "grants": [
+        {
+          "title": "EarthScope Student & Postdoc Travel Scholarships",
+          "eligibility": "Graduate students and early-career postdocs attending in-person Community Science Workshops.",
+          "coverage": "Travel scholarships covering airfare, lodging, and workshop registration."
+        }
+      ],
+      "notes": "Rolling 2027 calendar for GNSS processing, seismological computing, and GMT courses; virtual courses are free with digital badges."
     }
   ]
 }

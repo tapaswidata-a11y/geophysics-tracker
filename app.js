@@ -114,7 +114,11 @@ function renderStats() {
 function renderConferences() {
   const q = state.search.trim().toLowerCase();
   let list = state.conferences.filter((c) => {
-    if (state.category !== 'All' && c.category !== state.category) return false;
+    if (state.category === 'India') {
+      if (!String(c.location || '').toLowerCase().includes('india')) return false;
+    } else if (state.category !== 'All' && c.category !== state.category) {
+      return false;
+    }
     if (state.openOnly && !hasAnyOpenDeadline(c)) return false;
     if (!q) return true;
     const haystack = [

@@ -1220,6 +1220,380 @@
         }
       ],
       "notes": "Rolling 2027 calendar on geodynamics.org for ASPECT, PyLith, and subduction/fault-cycle modeling training."
+    },
+    {
+      "id": "igu-convention-india-2027",
+      "name": "IGU Annual Convention (Indian Geophysical Union)",
+      "acronym": "IGU India",
+      "organizer": "Indian Geophysical Union (CSIR-NGRI)",
+      "category": "General Geophysics",
+      "subfields": [
+        "Seismology",
+        "Geodesy",
+        "Ionosphere / TEC",
+        "Solid Earth",
+        "Natural Hazards",
+        "India"
+      ],
+      "start_date": "2027-11-18",
+      "end_date": "2027-11-20",
+      "location": "Hyderabad / Rotating Host, India",
+      "format": "In-Person",
+      "website": "https://iguonline.in/",
+      "deadlines": {
+        "abstract": "2027-09-30",
+        "travel_grant": "2027-10-15",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to non-members; IGU student/life members get discounted registration.",
+        "abstract_fee": "Paid registration (~\u20b92,000\u2013\u20b94,000 for students; \u20b95,000+ for faculty/industry)"
+      },
+      "grants": [
+        {
+          "title": "IGU Student Travel & Accommodation Support + ANRF/CSIR Grants",
+          "eligibility": "PhD scholars and MSc students presenting oral/poster papers (especially from IISERs/IITs/Universities).",
+          "coverage": "Train fare reimbursement and subsidized/covered hostel or guest-house accommodation; Best Paper / Young Scientist awards."
+        }
+      ],
+      "notes": "Flagship Indian geophysics conference; regularly features dedicated sessions on Northeast India, Indo-Burma, Himalaya, and ionospheric TEC."
+    },
+    {
+      "id": "spg-india-2027",
+      "name": "SPG India Biennial International Conference & Exposition",
+      "acronym": "SPG India",
+      "organizer": "Society of Petroleum Geophysicists, India",
+      "category": "Exploration & Applied",
+      "subfields": [
+        "Seismic Imaging",
+        "Ambient Noise",
+        "FWI",
+        "Machine Learning",
+        "India"
+      ],
+      "start_date": "2027-11-05",
+      "end_date": "2027-11-07",
+      "location": "Jaipur / Kochi (TBA), India",
+      "format": "In-Person",
+      "website": "https://www.spgindia.org/",
+      "deadlines": {
+        "abstract": "2027-07-31",
+        "travel_grant": "2027-08-31",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "SPG student chapters receive subsidized or waived registration.",
+        "abstract_fee": "Paid for professionals; heavily subsidized/sponsored for selected student presenters"
+      },
+      "grants": [
+        {
+          "title": "SPG Student Sponsorship & Travel Grant",
+          "eligibility": "Geophysics/geology students from recognized Indian institutes with accepted papers or SPG student chapter nominees.",
+          "coverage": "Registration waiver, travel support, and hotel/hostel accommodation."
+        }
+      ],
+      "notes": "India's largest applied geophysics & seismic imaging conference with strong industry-academia funding."
+    },
+    {
+      "id": "aeg-india-2027",
+      "name": "AEG Annual Convention & International Seminar on Geophysics",
+      "acronym": "AEG India",
+      "organizer": "Association of Exploration Geophysicists (India)",
+      "category": "Exploration & Applied",
+      "subfields": [
+        "Applied Geophysics",
+        "Seismology",
+        "Near-Surface",
+        "Hazards",
+        "India"
+      ],
+      "start_date": "2027-10-20",
+      "end_date": "2027-10-22",
+      "location": "Hyderabad / Varanasi (TBA), India",
+      "format": "In-Person",
+      "website": "https://www.aegindia.org/",
+      "deadlines": {
+        "abstract": "2027-08-31",
+        "travel_grant": "2027-09-15",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Discounted registration for AEG student members.",
+        "abstract_fee": "Paid registration (~\u20b91,500\u2013\u20b93,500 students)"
+      },
+      "grants": [
+        {
+          "title": "AEG Student Travel & Accommodation Assistance",
+          "eligibility": "PhD/MSc presenters in geophysics and earth sciences.",
+          "coverage": "Partial/full train travel and subsidized accommodation via AEG & MoES/ANRF sponsorship."
+        }
+      ],
+      "notes": "Major annual Indian geophysics forum covering solid earth, exploration, and engineering geophysics."
+    },
+    {
+      "id": "see-iitr-2027",
+      "name": "Symposium on Earthquake Engineering (SEE) \u2014 IIT Roorkee",
+      "acronym": "SEE IITR",
+      "organizer": "Department of Earthquake Engineering, IIT Roorkee & ISET",
+      "category": "Seismology",
+      "subfields": [
+        "Seismic Hazard",
+        "b-value",
+        "Ground Motion",
+        "Earthquake Engineering",
+        "NE India",
+        "India"
+      ],
+      "start_date": "2027-12-10",
+      "end_date": "2027-12-12",
+      "location": "Roorkee, Uttarakhand, India",
+      "format": "In-Person",
+      "website": "https://www.iitr.ac.in/Departments/Earthquake%20Engineering%20Department/",
+      "deadlines": {
+        "abstract": "2027-06-30",
+        "travel_grant": "2027-09-30",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "ISET members receive discounted fees.",
+        "abstract_fee": "Paid registration (~\u20b93,000\u2013\u20b95,000 students; \u20b97,000+ faculty)"
+      },
+      "grants": [
+        {
+          "title": "ISET / MoES / ANRF Student Travel & Hostel Support",
+          "eligibility": "Indian PhD/MTech students presenting seismic hazard, ground motion, or NE India/Himalaya earthquake papers.",
+          "coverage": "Subsidized campus accommodation and MoES/ANRF travel grants."
+        }
+      ],
+      "notes": "India's premier earthquake engineering & seismic hazard symposium; Proceedings published by Springer."
+    },
+    {
+      "id": "nsss-isro-2027",
+      "name": "National Space Science Symposium (NSSS \u2014 ISRO)",
+      "acronym": "NSSS (ISRO)",
+      "organizer": "Indian Space Research Organisation (ISRO) / PRL / NARL",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": [
+        "Ionosphere / TEC",
+        "Space Weather",
+        "GNSS",
+        "Atmosphere-Ionosphere Coupling",
+        "India"
+      ],
+      "start_date": "2027-02-24",
+      "end_date": "2027-02-27",
+      "location": "India (ISRO / Host University)",
+      "format": "In-Person",
+      "website": "https://www.isro.gov.in/",
+      "deadlines": {
+        "abstract": "2026-12-20",
+        "travel_grant": "2027-01-15",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to all Indian researchers and PhD students.",
+        "abstract_fee": "Low/waived student fee (~\u20b91,000\u2013\u20b92,500)"
+      },
+      "grants": [
+        {
+          "title": "ISRO / DOS Student Travel & Accommodation Support",
+          "eligibility": "PhD scholars and young researchers presenting GNSS-TEC, ionospheric, or space-weather papers.",
+          "coverage": "Full or partial rail/air travel and free/subsidized campus accommodation."
+        }
+      ],
+      "notes": "Premier Indian forum for GNSS-TEC, seismo-ionospheric disturbances, and space weather."
+    },
+    {
+      "id": "ursi-rcrs-india-2027",
+      "name": "URSI Regional Conference on Radio Science (URSI-RCRS India)",
+      "acronym": "URSI-RCRS",
+      "organizer": "INSA / Indian National Committee for URSI",
+      "category": "Disasters, Hazards & TEC",
+      "subfields": [
+        "Ionosphere / TEC",
+        "GNSS",
+        "Radio Propagation",
+        "Space Weather",
+        "India"
+      ],
+      "start_date": "2027-03-18",
+      "end_date": "2027-03-21",
+      "location": "India (Rotating IIT / CSIR Host)",
+      "format": "In-Person",
+      "website": "https://www.ursi.org/",
+      "deadlines": {
+        "abstract": "2027-01-10",
+        "travel_grant": "2027-01-25",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to Indian and international researchers.",
+        "abstract_fee": "Paid (~\u20b92,500\u2013\u20b94,000 students); Young Scientist Awardees get waivers"
+      },
+      "grants": [
+        {
+          "title": "URSI-RCRS Young Scientist Award (YSA) & Student Travel Grant",
+          "eligibility": "Researchers under 35 presenting original ionospheric TEC, GNSS, or radio-science work.",
+          "coverage": "Registration waiver, travel support, and accommodation."
+        }
+      ],
+      "notes": "Strong Indian community in ionospheric TEC and GNSS perturbations."
+    },
+    {
+      "id": "anrf-moes-karyashala-2027",
+      "name": "ANRF (SERB) Karyashala & MoES Funded Workshops in Seismology & Tectonics",
+      "acronym": "ANRF / MoES Schools",
+      "organizer": "ANRF / MoES / CSIR-NGRI / WIHG / IISERs / IITs",
+      "category": "Funded Workshops & Schools",
+      "subfields": [
+        "Seismology",
+        "Ambient Noise",
+        "Receiver Functions",
+        "NE India",
+        "Hazards",
+        "India"
+      ],
+      "start_date": "2027-06-01",
+      "end_date": "2027-06-10",
+      "location": "Hyderabad / Dehradun / Kolkata / Roorkee, India",
+      "format": "In-Person",
+      "website": "https://anrfonline.in/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": "2027-04-30",
+        "waiver": "2027-04-30"
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "No membership required; selection by short CV and statement of purpose.",
+        "abstract_fee": "\u20b90 (100% Free \u2014 Government Funded)"
+      },
+      "grants": [
+        {
+          "title": "ANRF Accelerate Vigyan (Karyashala / Vritika) & MoES Full Funding",
+          "eligibility": "Indian PhD scholars and PG students in Earth Sciences / Geophysics.",
+          "coverage": "100% funded: zero registration fee, AC rail/travel reimbursement, hostel accommodation, and all meals."
+        }
+      ],
+      "notes": "Look out for CSIR-NGRI, WIHG Dehradun, IIT Roorkee, and IISER Kolkata/Pune summer/winter workshops."
+    },
+    {
+      "id": "iig-ionosphere-workshops-2027",
+      "name": "IIG National Workshops on Geomagnetism, Ionosphere & GNSS-TEC",
+      "acronym": "IIG Workshops",
+      "organizer": "Indian Institute of Geomagnetism (DST, Govt. of India)",
+      "category": "Funded Workshops & Schools",
+      "subfields": [
+        "Ionosphere / TEC",
+        "Geomagnetism",
+        "Space Weather",
+        "Solid Earth",
+        "India"
+      ],
+      "start_date": "2027-08-15",
+      "end_date": "2027-08-20",
+      "location": "Navi Mumbai / Shillong / Tirunelveli, India",
+      "format": "In-Person",
+      "website": "https://iigm.res.in/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": "2027-06-30",
+        "waiver": "2027-06-30"
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to PhD scholars and early-career researchers across India.",
+        "abstract_fee": "\u20b90 (Free / DST-Funded)"
+      },
+      "grants": [
+        {
+          "title": "IIG / DST Full Participant Support",
+          "eligibility": "Selected Indian PhD students and postdocs working on TEC, ionosphere, or geomagnetic induction.",
+          "coverage": "Free registration, guest-house accommodation, meals, and travel reimbursement."
+        }
+      ],
+      "notes": "IIG also runs a regional center in Shillong (NE India), making it directly relevant to NE India TEC & geomagnetic studies."
+    },
+    {
+      "id": "igc-gsi-india-2027",
+      "name": "Indian Geological Congress (IGC) & Geological Society of India Convention",
+      "acronym": "IGC / GSI",
+      "organizer": "Indian Geological Congress & Geological Society of India",
+      "category": "General Geology & Geochemistry",
+      "subfields": [
+        "Tectonics",
+        "NE India",
+        "Himalaya",
+        "Natural Hazards",
+        "Geophysics",
+        "India"
+      ],
+      "start_date": "2027-11-24",
+      "end_date": "2027-11-26",
+      "location": "India (Rotating University / GSI Host)",
+      "format": "In-Person",
+      "website": "https://www.geosocindia.org/",
+      "deadlines": {
+        "abstract": "2027-09-15",
+        "travel_grant": "2027-10-10",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "GSI fellows/student members get reduced fees.",
+        "abstract_fee": "Paid registration (~\u20b91,500\u2013\u20b93,000 students)"
+      },
+      "grants": [
+        {
+          "title": "GSI / ANRF / MoES Student Travel & Accommodation Support",
+          "eligibility": "Indian PhD/MSc researchers presenting papers on Himalaya, Indo-Burma, NE India, or hazards.",
+          "coverage": "Travel reimbursement and subsidized campus stay."
+        }
+      ],
+      "notes": "Strong regional focus on NE India, Himalaya, and active tectonics."
+    },
+    {
+      "id": "icts-geophysics-schools-2027",
+      "name": "ICTS-TIFR Programs & Schools on Earthquake Physics, Fluids & Inverse Modeling",
+      "acronym": "ICTS-TIFR",
+      "organizer": "International Centre for Theoretical Sciences (ICTS-TIFR)",
+      "category": "Funded Workshops & Schools",
+      "subfields": [
+        "Earthquake Physics",
+        "Inverse Theory",
+        "Geodynamics",
+        "Seismology",
+        "India"
+      ],
+      "start_date": "2027-07-10",
+      "end_date": "2027-07-21",
+      "location": "Bengaluru, Karnataka, India",
+      "format": "Hybrid",
+      "website": "https://www.icts.res.in/programs",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": "2027-05-15",
+        "waiver": "2027-05-15"
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Selection-based; open to PhD students, postdocs, and faculty.",
+        "abstract_fee": "\u20b90 (100% Free \u2014 Funded by TIFR / DAE)"
+      },
+      "grants": [
+        {
+          "title": "ICTS Full Local Hospitality & Travel Support",
+          "eligibility": "Selected Indian & international PhD students and early-career researchers.",
+          "coverage": "Free on-campus accommodation, all meals, zero registration fee, and domestic train/air travel support."
+        }
+      ],
+      "notes": "World-class 1\u20132 week schools & discussion meetings in Bengaluru with full hospitality."
     }
   ]
 }

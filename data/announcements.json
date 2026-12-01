@@ -1,13 +1,6 @@
 {
   "announcements": [
     {
-      "id": "daily-urgent-2026-12-01",
-      "date": "2026-12-01",
-      "title": "Upcoming Deadlines (Next 7 Days) \u2014 2026-12-01",
-      "summary": "Deadlines due within 7 days: EGU27 (travel grant: 2026-12-01, 0d left)",
-      "emailed": false
-    },
-    {
       "id": "ann-2026-11-30-iugg",
       "date": "2026-11-30",
       "conference_id": "iugg-2027",
@@ -47,7 +40,7 @@
       "id": "ann-2026-11-30-ias",
       "date": "2026-11-30",
       "conference_id": "ias-2027",
-      "title": "IAS 2027 (Sedimentology, T\u00fcrkiye) Portal Opens Nov 30, 2026",
+      "title": "IAS 2027 (Sedimentology, Türkiye) Portal Opens Nov 30, 2026",
       "summary": "Abstract submissions and registration for the 39th International Meeting of Sedimentology open Nov 30, 2026, with IAS Student Travel Grants following.",
       "link": "https://ias2027izmir.org/",
       "emailed": false
@@ -58,7 +51,7 @@
       "conference_id": "igarss-2027",
       "title": "IEEE IGARSS 2027 Abstracts & Travel Grants Close Jan 11, 2027",
       "summary": "Submit papers on natural hazards, GNSS/TEC remote sensing, and ML along with IEEE GRSS travel support applications by January 11, 2027.",
-      "link": "https://www.grss-ieee.org/",
+      "link": "https://2027.ieeeigarss.org/",
       "emailed": false
     },
     {
@@ -67,15 +60,15 @@
       "conference_id": "ursi-atrasc-2027",
       "title": "URSI AT-RASC 2027 (TEC/Ionosphere) & Young Scientist Award Due Jan 18, 2027",
       "summary": "Paper submissions and Young Scientist Award applications (free registration, lodging, and partial travel grant) for Gran Canaria close January 18, 2027.",
-      "link": "https://www.atrasc.com/",
+      "link": "https://www.atrasc.com/home.php",
       "emailed": false
     },
     {
       "id": "ann-2026-12-01-snt2027",
       "date": "2026-12-01",
       "conference_id": "ctbto-snt-2027",
-      "title": "CTBTO SnT2027 Abstract Portal Opens Dec 10 \u2014 Full UN Travel Grants Available",
-      "summary": "Abstract submissions and financial support requests (airfare + DSA) for Vienna (Sep 28\u2013Oct 1, 2027) open December 10, 2026 and close March 15, 2027.",
+      "title": "CTBTO SnT2027 Abstract Portal Opens Dec 10 — Full UN Travel Grants Available",
+      "summary": "Abstract submissions and financial support requests (airfare + DSA) for Vienna (Sep 28–Oct 1, 2027) open December 10, 2026 and close March 15, 2027.",
       "link": "https://www.ctbto.org/",
       "emailed": false
     },
@@ -84,35 +77,17 @@
       "date": "2026-12-01",
       "conference_id": "ictp-gnss-ml-2027",
       "title": "ICTP 2027 Funded Workshops Announced (GNSS-ML Ionosphere & Earthquakes)",
-      "summary": "Two fully funded ICTP 2027 events added: GNSS Data & ML for Ionospheric/Space Weather Modelling (Oct 19\u201328) and Lithospheric Structure & Earthquakes (Oct 18\u201329, Trieste).",
-      "link": "https://indico.ictp.it/",
-      "emailed": false
-    },
-    {
-      "id": "ann-2026-12-01-heliophysics",
-      "date": "2026-12-01",
-      "conference_id": "nasa-heliophysics-summer-2027",
-      "title": "NASA Heliophysics Summer School 2027 \u2014 Full Travel & Lodging Support (~Jan 31)",
-      "summary": "UCAR/CPAESS & NASA Living With a Star summer school in Boulder (late July 2027) covers full airfare, lodging, and per diem for PhDs & early postdocs globally.",
-      "link": "https://heliophysics.ucar.edu/",
+      "summary": "Two fully funded ICTP 2027 events added: GNSS Data & ML for Ionospheric/Space Weather Modelling (Oct 19–28) and Lithospheric Structure & Earthquakes (Oct 18–29, Trieste).",
+      "link": "https://indico.ictp.it/event/11473/",
       "emailed": false
     },
     {
       "id": "ann-2026-12-01-erice",
       "date": "2026-12-01",
       "conference_id": "erice-geophysics-2027",
-      "title": "44th International School of Geophysics (Erice, Sicily) \u2014 ~20 Scholarships",
-      "summary": "June 27 \u2013 July 1, 2027 on 'Faults, fluids and the seismic cycle'. ~20 scholarships planned covering lodging and meals for PhDs and ECRs.",
+      "title": "44th International School of Geophysics (Erice, Sicily) — ~20 Scholarships",
+      "summary": "June 27 – July 1, 2027 on 'Faults, fluids and the seismic cycle'. ~20 scholarships planned covering lodging and meals for PhDs and ECRs.",
       "link": "https://www.socgeol.it/",
-      "emailed": false
-    },
-    {
-      "id": "ann-2026-12-01-cedar",
-      "date": "2026-12-01",
-      "conference_id": "cedar-workshop-2027",
-      "title": "CEDAR Workshop 2027 (Ionosphere & Coupling) \u2014 Student Travel Support (~Mid-Mar)",
-      "summary": "NSF CEDAR June 2027 workshop offers registration waivers and lodging support for non-US students (plus airfare for US-based students).",
-      "link": "https://cedarscience.org/",
       "emailed": false
     }
   ]

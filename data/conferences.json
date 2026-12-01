@@ -7,7 +7,7 @@
       "acronym": "EGU27",
       "organizer": "European Geosciences Union",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Hydrology", "Atmospheric", "Planetary"],
+      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Natural Hazards", "Ionosphere / TEC", "Hydrology", "Atmospheric", "Planetary"],
       "start_date": "2027-04-04",
       "end_date": "2027-04-09",
       "location": "Vienna, Austria",
@@ -110,7 +110,7 @@
       "acronym": "JpGU 2027",
       "organizer": "Japan Geoscience Union",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Space & Planetary", "Atmospheric", "Biogeosciences"],
+      "subfields": ["Solid Earth", "Space & Planetary", "Ionosphere / TEC", "Natural Hazards", "Atmospheric", "Biogeosciences"],
       "start_date": "2027-05-23",
       "end_date": "2027-05-28",
       "location": "Chiba, Japan",
@@ -177,7 +177,7 @@
       "acronym": "IUGG 2027",
       "organizer": "International Union of Geodesy and Geophysics",
       "category": "General Geophysics",
-      "subfields": ["Geodesy", "Seismology", "Geomagnetism", "Volcanology", "Hydrology", "Cryosphere"],
+      "subfields": ["Geodesy", "Seismology", "Geomagnetism", "Ionosphere / TEC", "Natural Hazards", "Volcanology", "Hydrology", "Cryosphere"],
       "start_date": "2027-07-16",
       "end_date": "2027-07-22",
       "location": "Incheon, Republic of Korea",
@@ -208,7 +208,7 @@
       "acronym": "AOGS 2027",
       "organizer": "Asia Oceania Geosciences Society",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Hydrology", "Ocean Sciences", "Atmospheric", "Planetary", "Solar-Terrestrial"],
+      "subfields": ["Solid Earth", "Solar-Terrestrial", "Ionosphere / TEC", "Natural Hazards", "Hydrology", "Ocean Sciences", "Atmospheric", "Planetary"],
       "start_date": "2027-07-25",
       "end_date": "2027-07-30",
       "location": "Singapore",
@@ -311,7 +311,7 @@
       "acronym": "AGU27",
       "organizer": "American Geophysical Union",
       "category": "General Geophysics",
-      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Tectonophysics", "Planetary", "Climate"],
+      "subfields": ["Solid Earth", "Seismology", "Geodesy", "Tectonophysics", "Natural Hazards", "Space Physics & TEC", "Planetary", "Climate"],
       "start_date": "2027-12-13",
       "end_date": "2027-12-17",
       "location": "Washington, D.C., USA",
@@ -851,6 +851,192 @@
         }
       ],
       "notes": "Rolling 2027 calendar for GNSS processing, seismological computing, and GMT courses; virtual courses are free with digital badges."
+    },
+    {
+      "id": "nasa-heliophysics-summer-2027",
+      "name": "NASA Heliophysics Summer School 2027 (UCAR / CPAESS)",
+      "acronym": "Heliophysics School 2027",
+      "organizer": "NASA Living With a Star & UCAR CPAESS",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Ionosphere & TEC", "Space Weather", "Solar-Terrestrial Coupling", "Magnetosphere"],
+      "start_date": "2027-07-20",
+      "end_date": "2027-07-28",
+      "location": "Boulder, CO, USA",
+      "format": "In-Person",
+      "website": "https://heliophysics.ucar.edu/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": "2027-01-31",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to PhD students & 1st/2nd-year postdocs from U.S. and international institutions.",
+        "abstract_fee": "Free (No application or tuition fee)"
+      },
+      "grants": [
+        {
+          "title": "NASA / UCAR Full Travel, Lodging & Per Diem Fellowship",
+          "eligibility": "Advanced PhD students and early-career postdocs (within 2 years of PhD) worldwide.",
+          "coverage": "Full airline tickets, lodging in Boulder, per diem/meals, plus Heliophysics textbook series."
+        }
+      ],
+      "notes": "Anticipated late-July 2027 dates with application deadline historically ~January 31. Check heliophysics.ucar.edu for exact 2027 call."
+    },
+    {
+      "id": "erice-geophysics-2027",
+      "name": "44th International School of Geophysics: Faults, Fluids and the Seismic Cycle",
+      "acronym": "Erice Geophysics 2027",
+      "organizer": "Ettore Majorana Foundation & Centre for Scientific Culture",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Seismology", "Earthquake Cycle", "Fault Mechanics", "Geohazards"],
+      "start_date": "2027-06-27",
+      "end_date": "2027-07-01",
+      "location": "Erice, Sicily, Italy",
+      "format": "In-Person",
+      "website": "https://www.socgeol.it/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to ~100 global participants (lectures, discussions, and poster sessions).",
+        "abstract_fee": "Check 2nd announcement for fee & grant portal"
+      },
+      "grants": [
+        {
+          "title": "Erice International School Scholarships (~20 Grants)",
+          "eligibility": "PhD students and early-career researchers/scientists selected competitively.",
+          "coverage": "Full lodging and meals in Erice for the duration of the school."
+        }
+      ],
+      "notes": "Covers physical processes of the seismic cycle, rock rheology, and natural/induced seismicity. ~20 scholarships planned."
+    },
+    {
+      "id": "cedar-workshop-2027",
+      "name": "CEDAR Workshop 2027 (Coupling, Energetics & Dynamics of Atmospheric Regions)",
+      "acronym": "CEDAR 2027",
+      "organizer": "NSF CEDAR & UCAR CPAESS",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Ionosphere & TEC", "Atmosphere-Ionosphere Coupling", "Space Weather", "ML & Data Assimilation"],
+      "start_date": "2027-06-20",
+      "end_date": "2027-06-25",
+      "location": "USA (TBA)",
+      "format": "In-Person",
+      "website": "https://cedarscience.org/",
+      "deadlines": {
+        "abstract": "2027-03-15",
+        "travel_grant": "2027-03-15",
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to ionospheric/atmospheric researchers; features a dedicated Student Workshop Day.",
+        "abstract_fee": "Free poster submission"
+      },
+      "grants": [
+        {
+          "title": "CEDAR Student Travel Support (Registration, Lodging & Airfare)",
+          "eligibility": "Non-US students can apply for lodging support and registration waivers; US-institution students also receive airfare.",
+          "coverage": "Registration waiver + lodging support (plus airfare via UCAR CPAESS for US-based students)."
+        }
+      ],
+      "notes": "Anticipated mid-to-late June 2027 with student travel support closing ~mid-March. Requires advisor recommendation form."
+    },
+    {
+      "id": "unoosa-unspider-gnss-2027",
+      "name": "UNOOSA / UN-SPIDER & ICG Workshops on GNSS, Ionosphere & Early Warning (2027)",
+      "acronym": "UNOOSA / ICG 2027",
+      "organizer": "UN Office for Outer Space Affairs (UNOOSA / ICG / ISWI)",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["GNSS & Ionosphere TEC", "Early Warning (EW4All)", "Disaster Risk Reduction", "Space Weather"],
+      "start_date": "2027-04-01",
+      "end_date": "2027-11-30",
+      "location": "Global (Rolling UN Venues)",
+      "format": "In-Person",
+      "website": "https://www.unoosa.org/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to researchers and technical experts from UN member states.",
+        "abstract_fee": "Free (No registration fee)"
+      },
+      "grants": [
+        {
+          "title": "UN / UNOOSA Travel Grants & Daily Subsistence Allowance (DSA)",
+          "eligibility": "Qualified researchers, PhD students, and experts from developing nations (including India).",
+          "coverage": "International round-trip airfare and/or Daily Subsistence Allowance (DSA) for lodging and meals."
+        }
+      ],
+      "notes": "Rolling 2027 calls on unoosa.org and un-spider.org covering GNSS scintillation, ionospheric monitoring, and disaster early warning."
+    },
+    {
+      "id": "cospar-cbw-2027",
+      "name": "COSPAR Capacity Building Workshops (2027 Series)",
+      "acronym": "COSPAR CBW 2027",
+      "organizer": "COSPAR Panel on Capacity Building",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Ionosphere & Space Weather", "Earth Observation", "GNSS & Remote Sensing", "Data Analysis"],
+      "start_date": "2027-03-01",
+      "end_date": "2027-11-30",
+      "location": "Regional Hosts (Developing Nations)",
+      "format": "In-Person",
+      "website": "https://cosparhq.cnes.fr/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Intensive 1–2 week hands-on workshops for PhDs and young scientists from developing countries.",
+        "abstract_fee": "Free (No registration fee)"
+      },
+      "grants": [
+        {
+          "title": "COSPAR Full Local Lodging, Meals & Travel Assistance",
+          "eligibility": "Selected non-local PhD students and early-career researchers from developing countries.",
+          "coverage": "Zero registration fee + full accommodation, meals, and travel subsidies."
+        }
+      ],
+      "notes": "Participants in COSPAR CBWs also become eligible for the COSPAR Capacity Building Fellowship (~March 31 deadline). Monitor cosparhq.cnes.fr for 2027 calls."
+    },
+    {
+      "id": "cig-workshops-2027",
+      "name": "CIG Geodynamics Summer Workshops & Hackathons (2027)",
+      "acronym": "CIG 2027",
+      "organizer": "Computational Infrastructure for Geodynamics (CIG)",
+      "category": "Funded Workshops & Schools",
+      "subfields": ["Computational Geodynamics", "Tectonics & Faults", "Seismic Modeling", "ASPECT / PyLith"],
+      "start_date": "2027-06-01",
+      "end_date": "2027-08-31",
+      "location": "USA / Hybrid",
+      "format": "Hybrid",
+      "website": "https://geodynamics.org/",
+      "deadlines": {
+        "abstract": null,
+        "travel_grant": null,
+        "waiver": null
+      },
+      "submission_fees": {
+        "membership_required": "No",
+        "membership_note": "Open to graduate students, postdocs, and researchers in solid-Earth modeling.",
+        "abstract_fee": "Free (Workshop registration)"
+      },
+      "grants": [
+        {
+          "title": "CIG Student & Early-Career Travel Support",
+          "eligibility": "Graduate students and early-career researchers attending hands-on summer workshops.",
+          "coverage": "Travel grants and lodging assistance for accepted workshop participants."
+        }
+      ],
+      "notes": "Rolling 2027 calendar on geodynamics.org for ASPECT, PyLith, and subduction/fault-cycle modeling training."
     }
   ]
 }

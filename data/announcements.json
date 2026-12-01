@@ -80,6 +80,33 @@
       "summary": "Two fully funded ICTP 2027 events added: GNSS Data & ML for Ionospheric/Space Weather Modelling (Oct 19–28) and Lithospheric Structure & Earthquakes (Oct 18–29, Trieste).",
       "link": "https://indico.ictp.it/",
       "emailed": false
+    },
+    {
+      "id": "ann-2026-12-01-heliophysics",
+      "date": "2026-12-01",
+      "conference_id": "nasa-heliophysics-summer-2027",
+      "title": "NASA Heliophysics Summer School 2027 — Full Travel & Lodging Support (~Jan 31)",
+      "summary": "UCAR/CPAESS & NASA Living With a Star summer school in Boulder (late July 2027) covers full airfare, lodging, and per diem for PhDs & early postdocs globally.",
+      "link": "https://heliophysics.ucar.edu/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-12-01-erice",
+      "date": "2026-12-01",
+      "conference_id": "erice-geophysics-2027",
+      "title": "44th International School of Geophysics (Erice, Sicily) — ~20 Scholarships",
+      "summary": "June 27 – July 1, 2027 on 'Faults, fluids and the seismic cycle'. ~20 scholarships planned covering lodging and meals for PhDs and ECRs.",
+      "link": "https://www.socgeol.it/",
+      "emailed": false
+    },
+    {
+      "id": "ann-2026-12-01-cedar",
+      "date": "2026-12-01",
+      "conference_id": "cedar-workshop-2027",
+      "title": "CEDAR Workshop 2027 (Ionosphere & Coupling) — Student Travel Support (~Mid-Mar)",
+      "summary": "NSF CEDAR June 2027 workshop offers registration waivers and lodging support for non-US students (plus airfare for US-based students).",
+      "link": "https://cedarscience.org/",
+      "emailed": false
     }
   ]
 }

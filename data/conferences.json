@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "conferences": [
     {
       "id": "egu-2027",
@@ -30,13 +30,13 @@
       "submission_fees": {
         "membership_required": "Yes",
         "membership_note": "First authors must be active EGU members for the calendar year (can join/renew during submission).",
-        "abstract_fee": "€50 per abstract (APC, separate from registration)"
+        "abstract_fee": "\u20ac50 per abstract (APC, separate from registration)"
       },
       "grants": [
         {
           "title": "EGU Travel Support (Roland Schlich)",
           "eligibility": "Early-career scientists (ECS) and researchers from low- and middle-income countries (LMICs) who are first authors.",
-          "coverage": "Registration fee waiver, abstract processing charge refund, and up to €400 travel contribution."
+          "coverage": "Registration fee waiver, abstract processing charge refund, and up to \u20ac400 travel contribution."
         },
         {
           "title": "Accessibility & Inclusivity Waivers",
@@ -184,14 +184,14 @@
       },
       "submission_fees": {
         "membership_required": "Optional",
-        "membership_note": "EAGE Student Membership is €25/yr (sponsored 1st-year options via Student Fund) and gives major registration discounts.",
+        "membership_note": "EAGE Student Membership is \u20ac25/yr (sponsored 1st-year options via Student Fund) and gives major registration discounts.",
         "abstract_fee": "No separate abstract fee; registration required upon acceptance"
       },
       "grants": [
         {
           "title": "EAGE Student Fund & PACE Grants",
           "eligibility": "Students and active geoscientists (PACE) lacking full institutional funding.",
-          "coverage": "Travel/participation grants and subsidized €25 student membership."
+          "coverage": "Travel/participation grants and subsidized \u20ac25 student membership."
         },
         {
           "title": "Economic Hardship Programme & Fee Waivers",
@@ -352,7 +352,7 @@
       },
       "submission_fees": {
         "membership_required": "Optional",
-        "membership_note": "EAGE student membership is €25/yr and provides discounted conference registration.",
+        "membership_note": "EAGE student membership is \u20ac25/yr and provides discounted conference registration.",
         "abstract_fee": "No separate abstract fee; registration required upon acceptance"
       },
       "grants": [
@@ -428,7 +428,7 @@
       ],
       "start_date": "2027-06-14",
       "end_date": "2027-06-16",
-      "location": "Çeşme – İzmir, Türkiye",
+      "location": "\u00c7e\u015fme \u2013 \u0130zmir, T\u00fcrkiye",
       "format": "In-Person",
       "website": "https://ias2027izmir.org/",
       "deadlines": {
@@ -502,7 +502,7 @@
       ],
       "start_date": "2027-10-16",
       "end_date": "2027-10-20",
-      "location": "Montréal, Québec, Canada",
+      "location": "Montr\u00e9al, Qu\u00e9bec, Canada",
       "format": "In-Person",
       "website": "https://www.geosociety.org/",
       "deadlines": {
@@ -532,7 +532,7 @@
           "coverage": "Meeting registration waiver."
         }
       ],
-      "notes": "Technical program runs Oct 17–20; opening reception Oct 16, 2027."
+      "notes": "Technical program runs Oct 17\u201320; opening reception Oct 16, 2027."
     },
     {
       "id": "igc-2028",
@@ -634,7 +634,7 @@
       "submission_fees": {
         "membership_required": "No",
         "membership_note": "No URSI membership required to submit a paper or apply for the Young Scientist Award.",
-        "abstract_fee": "Check portal (2–4 page summary paper)"
+        "abstract_fee": "Check portal (2\u20134 page summary paper)"
       },
       "grants": [
         {
@@ -768,7 +768,7 @@
       ],
       "start_date": "2027-10-19",
       "end_date": "2027-10-28",
-      "location": "Abidjan, Côte d'Ivoire",
+      "location": "Abidjan, C\u00f4te d'Ivoire",
       "format": "In-Person",
       "website": "https://indico.ictp.it/event/11473/",
       "deadlines": {
@@ -788,7 +788,7 @@
           "coverage": "No registration fee + full/partial airfare, local accommodation, and daily living stipend."
         }
       ],
-      "notes": "Verified on ICTP Indico (smr 4399, Oct 19–28, 2027, Abidjan). Monitor event page for application opening."
+      "notes": "Verified on ICTP Indico (smr 4399, Oct 19\u201328, 2027, Abidjan). Monitor event page for application opening."
     },
     {
       "id": "ictp-lithosphere-eq-2027",
@@ -824,7 +824,7 @@
           "coverage": "Zero registration fee + travel grant, on-campus/local accommodation, and subsistence allowance."
         }
       ],
-      "notes": "Verified on ICTP Indico (smr 4396, Oct 18–29, 2027, Trieste). Ideal for seismology, receiver functions, tomography, and earthquake hazard researchers."
+      "notes": "Verified on ICTP Indico (smr 4396, Oct 18\u201329, 2027, Trieste). Ideal for seismology, receiver functions, tomography, and earthquake hazard researchers."
     },
     {
       "id": "nhc-workshop-2027",
@@ -860,7 +860,7 @@
           "coverage": "Full registration waiver + travel, airfare, and lodging stipend for Boulder workshop."
         }
       ],
-      "notes": "Verified on hazards.colorado.edu/workshop/2027 (June 13–16, 2027, Boulder, CO). Student award/scholarship deadlines will be posted on the 2027 portal."
+      "notes": "Verified on hazards.colorado.edu/workshop/2027 (June 13\u201316, 2027, Boulder, CO). Student award/scholarship deadlines will be posted on the 2027 portal."
     },
     {
       "id": "codata-rda-2027",
@@ -896,7 +896,7 @@
           "coverage": "No registration fee + travel airfare, accommodation, and living stipends at ICTP Trieste."
         }
       ],
-      "notes": "Verified on ICTP Indico (smr 4376, July 26 – August 13, 2027, ICTP Trieste). Covers research data science, ML, and computational workflows."
+      "notes": "Verified on ICTP Indico (smr 4376, July 26 \u2013 August 13, 2027, ICTP Trieste). Covers research data science, ML, and computational workflows."
     },
     {
       "id": "erice-geophysics-2027",
@@ -968,7 +968,7 @@
           "coverage": "Zero registration fee + travel grant, lodging, and daily living stipend at ICTP Trieste."
         }
       ],
-      "notes": "Verified on ICTP Indico (smr 4394, Oct 11–15, 2027, Trieste)."
+      "notes": "Verified on ICTP Indico (smr 4394, Oct 11\u201315, 2027, Trieste)."
     },
     {
       "id": "ictp-ml-highdim-2027",
@@ -1004,7 +1004,7 @@
           "coverage": "Zero registration fee + travel, local accommodation, and subsistence allowance."
         }
       ],
-      "notes": "Verified on ICTP Indico (smr 4360, June 14–17, 2027, Trieste). Useful for ML methodology in geophysics/TEC."
+      "notes": "Verified on ICTP Indico (smr 4360, June 14\u201317, 2027, Trieste). Useful for ML methodology in geophysics/TEC."
     },
     {
       "id": "ictp-compound-extremes-2027",
@@ -1040,7 +1040,7 @@
           "coverage": "Zero registration fee + travel grant, accommodation, and subsistence allowance."
         }
       ],
-      "notes": "Verified on ICTP Indico (smr 4371, July 14–16, 2027, Trieste)."
+      "notes": "Verified on ICTP Indico (smr 4371, July 14\u201316, 2027, Trieste)."
     }
   ]
 }
